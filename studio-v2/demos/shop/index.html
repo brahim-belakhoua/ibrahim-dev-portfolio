@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Sol — Concept Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body class="theme-shop" data-page="shop">
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <div class="demo-bar">
+    <div class="container">
+      <span data-i18n="banner">Démonstration Studio — ibrahim.dev</span>
+      <a href="../../index.html" data-i18n="back">Retour au portfolio</a>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand brand-display" data-i18n="brand">Maison Sol</a>
+      <nav class="nav-links">
+        <a href="#catalog" data-i18n="navCatalog">Collection</a>
+        <a href="#values" data-i18n="navValues">Livraison</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="fr" class="active">FR</button>
+          <button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="ar">AR</button>
+        </div>
+        <button type="button" class="cart-trigger" id="openBag">
+          <span data-i18n="bagLabel">Panier</span>
+          <span class="cart-count" id="bagCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-flagship">
+      <div class="container">
+        <div class="hero-flagship-grid">
+          <div data-reveal>
+            <span class="kicker" data-i18n="heroKicker">Collection permanente · Livraison Tunisie</span>
+            <h1 class="serif hero-title" data-i18n-html="heroTitleHtml">Objets simples, <em>matières durables</em>.</h1>
+            <p class="lead" data-i18n="heroSub">Parcourez la sélection, consultez les détails produit et commandez directement sur WhatsApp. Livraison offerte dès 150 DT.</p>
+            <div class="hero-cta-row">
+              <a href="#catalog" class="btn btn-primary" data-i18n="heroBtn1">Voir la collection</a>
+              <a href="#values" class="link-arrow" data-i18n="heroBtn2">Conditions &amp; livraison</a>
+            </div>
+          </div>
+          <div data-reveal>
+            <div class="photo-frame">
+              <img src="../../assets/img/shop-hero.jpg" alt="Sélection Maison Sol">
+            </div>
+            <div class="photo-caption">
+              <span data-i18n="capL">Expédition 24–48h</span>
+              <span data-i18n="capR">Paiement à la livraison</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="section section-alt">
+      <div class="container">
+        <div class="catalog-toolbar">
+          <div class="tab-bar" id="shopFilters"></div>
+          <select id="sortSelect" class="sort-select" aria-label="Sort products">
+            <option value="default" data-i18n="sortDef">Tri : Sélection</option>
+            <option value="asc" data-i18n="sortAsc">Prix croissant</option>
+            <option value="desc" data-i18n="sortDesc">Prix décroissant</option>
+          </select>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section id="values" class="section section-tight">
+      <div class="container">
+        <div class="ledger" style="margin-top:0;border-bottom:0" data-reveal>
+          <div class="ledger-cell">
+            <span data-i18n="v1L">Expédition</span>
+            <strong data-i18n="v1V">24h Tunis · 48h régions</strong>
+          </div>
+          <div class="ledger-cell">
+            <span data-i18n="v2L">Tarif livraison</span>
+            <strong data-i18n="v2V">7 DT · Offerte dès 150 DT</strong>
+          </div>
+          <div class="ledger-cell">
+            <span data-i18n="v3L">Paiement</span>
+            <strong data-i18n="v3V">Espèces à la réception</strong>
+          </div>
+          <div class="ledger-cell">
+            <span data-i18n="v4L">Échange</span>
+            <strong data-i18n="v4V">Simple sous 7 jours</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom" style="padding-top:0">
+      <span>© 2026 Maison Sol (Modèle de démonstration)</span>
+      <a href="../../index.html">Design : ibrahim.dev</a>
+    </div>
+  </footer>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop" id="prodModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-media"><img id="pmImg" src="" alt=""></div>
+      <div class="modal-body">
+        <button type="button" class="modal-close" id="pmClose" aria-label="Close">×</button>
+        <span class="mono-meta" id="pmCat"></span>
+        <h3 class="serif" id="pmTitle" style="margin-top:8px"></h3>
+        <div style="font-size:1.25rem;font-weight:600;margin-top:8px" id="pmPrice"></div>
+        <p class="lead" id="pmDesc" style="font-size:0.94rem;margin-top:14px"></p>
+        <ul class="modal-list" id="pmSpecs"></ul>
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary btn-full" id="pmAddBtn" data-i18n="addBtn">Ajouter au panier</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-over Bag Drawer -->
+  <div class="drawer-backdrop" id="bagBackdrop"></div>
+  <aside class="drawer" id="bagDrawer" aria-label="Shopping bag">
+    <div class="drawer-head">
+      <strong data-i18n="bagTitle">Votre panier</strong>
+      <button type="button" id="closeBag" aria-label="Close">×</button>
+    </div>
+    <div class="ship-meter">
+      <div id="shipText"></div>
+      <div class="ship-track"><span id="shipBar"></span></div>
+    </div>
+    <div class="drawer-body" id="bagItems"></div>
+    <div class="drawer-foot">
+      <div class="sum-line"><span data-i18n="subLabel">Sous-total</span><span id="bagSub">0 DT</span></div>
+      <div class="sum-line"><span data-i18n="shipLabel">Livraison</span><span id="bagShip">0 DT</span></div>
+      <div class="sum-total"><span data-i18n="totLabel">Total</span><span id="bagTotal">0 DT</span></div>
+      <button type="button" class="btn btn-wa btn-full" id="bagCheckout" data-i18n="checkout">Commander sur WhatsApp</button>
+    </div>
+  </aside>
+
+  <script src="../../assets/js/main.js"></script>
+  <script>
+    const shopI18n = {
+      fr: {
+        banner: "Démonstration Studio — ibrahim.dev", back: "Retour au portfolio", brand: "Maison Sol",
+        navCatalog: "Collection", navValues: "Livraison", bagLabel: "Panier",
+        heroKicker: "Collection permanente · Livraison Tunisie",
+        heroTitleHtml: "Objets simples, <em>matières durables</em>.",
+        heroSub: "Parcourez la sélection, consultez les détails produit et commandez directement sur WhatsApp. Livraison offerte dès 150 DT.",
+        heroBtn1: "Voir la collection", heroBtn2: "Conditions & livraison", capL: "Expédition 24–48h", capR: "Paiement à la livraison",
+        all: "Tout", bags: "Sacs", decor: "Maison", accessories: "Accessoires",
+        sortDef: "Tri : Sélection", sortAsc: "Prix croissant", sortDesc: "Prix décroissant",
+        addBtn: "Ajouter", viewBtn: "Aperçu", bagTitle: "Votre panier",
+        subLabel: "Sous-total", shipLabel: "Livraison", totLabel: "Total", freeShip: "Offerte",
+        empty: "Votre panier est vide.", checkout: "Commander sur WhatsApp",
+        v1L: "Expédition", v1V: "24h Tunis · 48h régions", v2L: "Tarif livraison", v2V: "7 DT · Offerte dès 150 DT",
+        v3L: "Paiement", v3V: "Espèces à la réception", v4L: "Échange", v4V: "Simple sous 7 jours"
+      },
+      en: {
+        banner: "Studio Demo — ibrahim.dev", back: "Back to portfolio", brand: "Maison Sol",
+        navCatalog: "Collection", navValues: "Shipping", bagLabel: "Bag",
+        heroKicker: "Permanent collection · Tunisia shipping",
+        heroTitleHtml: "Simple forms, <em>lasting materials</em>.",
+        heroSub: "Browse the edit, inspect product details, and place your order directly on WhatsApp. Free shipping over 150 DT.",
+        heroBtn1: "Browse collection", heroBtn2: "Shipping details", capL: "Ships in 24–48h", capR: "Cash on delivery",
+        all: "All", bags: "Bags", decor: "Home", accessories: "Accessories",
+        sortDef: "Sort: Featured", sortAsc: "Price: Low to High", sortDesc: "Price: High to Low",
+        addBtn: "Add", viewBtn: "Details", bagTitle: "Your bag",
+        subLabel: "Subtotal", shipLabel: "Shipping", totLabel: "Total", freeShip: "Free",
+        empty: "Your bag is empty.", checkout: "Order on WhatsApp",
+        v1L: "Dispatch", v1V: "24h Tunis · 48h regions", v2L: "Shipping rate", v2V: "7 DT · Free over 150 DT",
+        v3L: "Payment", v3V: "Cash on delivery", v4L: "Exchange", v4V: "Easy within 7 days"
+      },
+      ar: {
+        banner: "نموذج استوديو — ibrahim.dev", back: "العودة إلى الأعمال", brand: "دار سول",
+        navCatalog: "التشكيلة", navValues: "التوصيل", bagLabel: "السلة",
+        heroKicker: "تشكيلة دائمة · توصيل داخل تونس",
+        heroTitleHtml: "قطع هادئة، <em>خامات تدوم</em>.",
+        heroSub: "تصفح التشكيلة وشاهد تفاصيل كل منتج ثم أرسل طلبك مباشرة عبر واتساب. التوصيل مجاني فوق 150 دينار.",
+        heroBtn1: "تصفح التشكيلة", heroBtn2: "شروط التوصيل", capL: "توصيل 24–48 ساعة", capR: "الدفع عند الاستلام",
+        all: "الكل", bags: "حقائب", decor: "المنزل", accessories: "إكسسوارات",
+        sortDef: "الترتيب: المختارات", sortAsc: "السعر: من الأقل", sortDesc: "السعر: من الأعلى",
+        addBtn: "أضف", viewBtn: "تفاصيل", bagTitle: "سلة المشتريات",
+        subLabel: "المجموع الجزئي", shipLabel: "التوصيل", totLabel: "الإجمالي", freeShip: "مجاني",
+        empty: "السلة فارغة حالياً.", checkout: "إرسال الطلب عبر واتساب",
+        v1L: "الشحن", v1V: "24س تونس · 48س الولايات", v2L: "التوصيل", v2V: "7 د.ت · مجاني من 150 د.ت",
+        v3L: "الدفع", v3V: "نقداً عند الاستلام", v4L: "الاستبدال", v4V: "سهل خلال 7 أيام"
+      }
+    };
+
+    const products = [
+      { id: 1, cat: "bags", price: 68, img: "../../assets/img/shop-tote.jpg",
+        name: { fr: "Cabas en lin naturel", en: "Natural Linen Tote", ar: "حقيبة كتان طبيعي" },
+        desc: { fr: "Tote structuré en lin épais non blanchi, anses renforcées pour le quotidien.", en: "Structured heavy unbleached linen tote with reinforced daily handles.", ar: "حقيبة متينة من الكتان الطبيعي غير المبيض للاستخدام اليومي." },
+        specs: { fr: ["Lin naturel 320 g/m²", "40 × 36 × 12 cm"], en: ["320 gsm natural linen", "40 × 36 × 12 cm"], ar: ["كتان طبيعي 320 غ", "40 × 36 × 12 سم"] }
+      },
+      { id: 2, cat: "decor", price: 54, img: "../../assets/img/shop-vase.jpg",
+        name: { fr: "Vase en céramique mate", en: "Matte Ceramic Vase", ar: "مزهرية سيراميك مطفأ" },
+        desc: { fr: "Céramique tournée à la main, finition mate minérale idéale pour une branche d'olivier.", en: "Hand-thrown stoneware with a quiet matte finish for olive branches.", ar: "سيراميك يدوي بلمسة مطفأة هادئة مثالي لأغصان الزيتون." },
+        specs: { fr: ["Grès mat artisanal", "Hauteur 21 cm"], en: ["Handcrafted matte stoneware", "Height 21 cm"], ar: ["خزف مطفأ يدوي", "الارتفاع 21 سم"] }
+      },
+      { id: 3, cat: "accessories", price: 75, img: "../../assets/img/shop-sunglasses.jpg",
+        name: { fr: "Solaires acétate écaille", en: "Tortoise Acetate Frames", ar: "نظارات شمسية أسيتات" },
+        desc: { fr: "Monture en acétate écaille brun et verres teintés protection UV400.", en: "Warm tortoiseshell acetate frames paired with UV400 tinted lenses.", ar: "إطار أسيتات بلون السلحفاة مع عدسات بحماية UV400." },
+        specs: { fr: ["Protection UV400", "Étui souple inclus"], en: ["UV400 protection", "Soft pouch included"], ar: ["حماية UV400", "مع حافظة ناعمة"] }
+      },
+      { id: 4, cat: "decor", price: 42, img: "../../assets/img/shop-candle.jpg",
+        name: { fr: "Bougie verre ambré", en: "Amber Glass Candle", ar: "شمعة زجاج عنبري" },
+        desc: { fr: "Cire végétale et mèche coton, notes chaudes de cèdre et fleur d'oranger.", en: "Plant wax with cotton wick, soft notes of cedar and orange blossom.", ar: "شمع نباتي بفتيل قطني بعبير الأرز وزهر البرتقال." },
+        specs: { fr: ["180 g · ~40h de combustion", "Cire végétale"], en: ["180 g · ~40h burn time", "Plant-based wax"], ar: ["180 غ · نحو 40 ساعة", "شمع نباتي"] }
+      }
+    ];
+
+    const FREE_THRESHOLD = 150;
+    const SHIP_FEE = 7;
+    let lang = "fr", cat = "all", sortMode = "default", modalProdId = null;
+    const bag = {};
+
+    function renderFilters() {
+      const t = shopI18n[lang];
+      const list = ["all", "bags", "decor", "accessories"];
+      document.getElementById("shopFilters").innerHTML = list.map((c) =>
+        `<button type="button" class="tab-btn ${cat === c ? "active" : ""}" data-cat="${c}">${t[c]}</button>`
+      ).join("");
+      document.querySelectorAll("[data-cat]").forEach((b) => b.addEventListener("click", () => {
+        cat = b.dataset.cat;
+        renderFilters();
+        renderProducts();
+      }));
+    }
+
+    function openProdModal(id) {
+      const p = products.find((x) => x.id === id);
+      if (!p) return;
+      modalProdId = id;
+      document.getElementById("pmImg").src = p.img;
+      document.getElementById("pmCat").textContent = shopI18n[lang][p.cat];
+      document.getElementById("pmTitle").textContent = p.name[lang];
+      document.getElementById("pmPrice").textContent = `${p.price} DT`;
+      document.getElementById("pmDesc").textContent = p.desc[lang];
+      document.getElementById("pmSpecs").innerHTML = p.specs[lang].map((x) => `<li>${x}</li>`).join("");
+      document.getElementById("prodModal").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function addBag(id) {
+      bag[id] = (bag[id] || 0) + 1;
+      renderBag();
+      setBagOpen(true);
+    }
+
+    function renderProducts() {
+      const t = shopI18n[lang];
+      let list = cat === "all" ? [...products] : products.filter((p) => p.cat === cat);
+      if (sortMode === "asc") list.sort((a, b) => a.price - b.price);
+      if (sortMode === "desc") list.sort((a, b) => b.price - a.price);
+
+      document.getElementById("productGrid").innerHTML = list.map((p) => `
+        <article class="prod-card">
+          <div class="prod-media">
+            <img src="${p.img}" alt="${p.name[lang]}" loading="lazy">
+            <div class="prod-overlay">
+              <button type="button" data-add="${p.id}">${t.addBtn}</button>
+              <button type="button" class="ghost" data-view="${p.id}">${t.viewBtn}</button>
+            </div>
+          </div>
+          <div class="prod-meta">
+            <span class="prod-name">${p.name[lang]}</span>
+            <span class="prod-price">${p.price} DT</span>
+          </div>
+          <span class="prod-cat">${t[p.cat]}</span>
+          <button type="button" class="prod-mobile-btn" data-add="${p.id}">${t.addBtn}</button>
+        </article>
+      `).join("");
+
+      document.querySelectorAll("[data-add]").forEach((b) => b.addEventListener("click", () => addBag(Number(b.dataset.add))));
+      document.querySelectorAll("[data-view]").forEach((b) => b.addEventListener("click", () => openProdModal(Number(b.dataset.view))));
+    }
+
+    function renderBag() {
+      const t = shopI18n[lang];
+      const entries = Object.entries(bag).filter(([, q]) => q > 0);
+      const count = entries.reduce((s, [, q]) => s + q, 0);
+      let sub = 0;
+      document.getElementById("bagCount").textContent = String(count);
+
+      if (!entries.length) {
+        document.getElementById("bagItems").innerHTML = `<p style="color:var(--ink-subtle);margin:0;font-size:0.9rem">${t.empty}</p>`;
+      } else {
+        document.getElementById("bagItems").innerHTML = entries.map(([id, q]) => {
+          const p = products.find((x) => x.id === Number(id));
+          sub += p.price * q;
+          return `
+            <div class="bag-item">
+              <img src="${p.img}" alt="${p.name[lang]}" class="bag-thumb">
+              <div>
+                <div class="bag-name">${p.name[lang]}</div>
+                <div class="bag-sub">${p.price} DT</div>
+              </div>
+              <div class="qty-box">
+                <button type="button" data-q="-1" data-id="${id}">−</button>
+                <span>${q}</span>
+                <button type="button" data-q="1" data-id="${id}">+</button>
+              </div>
+            </div>
+          `;
+        }).join("");
+        document.querySelectorAll("[data-q]").forEach((b) => b.addEventListener("click", () => {
+          const id = Number(b.dataset.id);
+          bag[id] = Math.max(0, (bag[id] || 0) + Number(b.dataset.q));
+          renderBag();
+        }));
+      }
+
+      const ship = sub === 0 ? 0 : sub >= FREE_THRESHOLD ? 0 : SHIP_FEE;
+      const pct = Math.min(100, Math.round((sub / FREE_THRESHOLD) * 100));
+      document.getElementById("shipBar").style.width = `${pct}%`;
+      const rem = Math.max(0, FREE_THRESHOLD - sub);
+      document.getElementById("shipText").textContent = rem === 0 && sub > 0
+        ? (lang === "ar" ? "تهانينا — التوصيل مجاني!" : lang === "en" ? "Free shipping unlocked" : "Livraison offerte débloquée")
+        : (lang === "ar" ? `أضف ${rem} د.ت للتوصيل المجاني` : lang === "en" ? `Add ${rem} DT for free shipping` : `Plus que ${rem} DT pour la livraison offerte`);
+
+      document.getElementById("bagSub").textContent = `${sub} DT`;
+      document.getElementById("bagShip").textContent = sub >= FREE_THRESHOLD ? t.freeShip : `${ship} DT`;
+      document.getElementById("bagTotal").textContent = `${sub + ship} DT`;
+    }
+
+    function setBagOpen(v) {
+      document.getElementById("bagDrawer").classList.toggle("open", v);
+      document.getElementById("bagBackdrop").classList.toggle("open", v);
+    }
+
+    document.getElementById("openBag").addEventListener("click", () => setBagOpen(true));
+    document.getElementById("closeBag").addEventListener("click", () => setBagOpen(false));
+    document.getElementById("bagBackdrop").addEventListener("click", () => setBagOpen(false));
+    document.getElementById("sortSelect").addEventListener("change", (e) => { sortMode = e.target.value; renderProducts(); });
+    document.getElementById("pmClose").addEventListener("click", () => { document.getElementById("prodModal").classList.remove("open"); document.body.style.overflow = ""; });
+    document.getElementById("prodModal").addEventListener("click", (e) => { if (e.target.id === "prodModal") { e.target.classList.remove("open"); document.body.style.overflow = ""; } });
+    document.getElementById("pmAddBtn").addEventListener("click", () => {
+      document.getElementById("prodModal").classList.remove("open");
+      document.body.style.overflow = "";
+      if (modalProdId) addBag(modalProdId);
+    });
+    document.getElementById("bagCheckout").addEventListener("click", () => {
+      const entries = Object.entries(bag).filter(([, q]) => q > 0);
+      if (!entries.length) return;
+      let sub = 0;
+      const lines = entries.map(([id, q]) => {
+        const p = products.find((x) => x.id === Number(id));
+        sub += p.price * q;
+        return `- ${p.name[lang]} ×${q} (${p.price * q} DT)`;
+      });
+      const ship = sub >= FREE_THRESHOLD ? 0 : SHIP_FEE;
+      openWA(`Bonjour Maison Sol, nouvelle commande :\n${lines.join("\n")}\nLivraison : ${ship === 0 ? "Offerte" : ship + " DT"}\nTotal : ${sub + ship} DT`);
+    });
+
+    setupLang(shopI18n, (l) => {
+      lang = l;
+      renderFilters();
+      renderProducts();
+      renderBag();
+    });
+  </script>
+</body>
+</html>

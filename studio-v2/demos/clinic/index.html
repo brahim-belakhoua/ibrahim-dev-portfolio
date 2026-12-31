@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinique El Nour — Cabinet médical &amp; dentaire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body class="theme-clinic" data-page="clinic">
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <div class="demo-bar">
+    <div class="container">
+      <span data-i18n="banner">Démonstration Studio — ibrahim.dev</span>
+      <a href="../../index.html" data-i18n="back">Retour au portfolio</a>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand brand-display" data-i18n="brand">Clinique El Nour</a>
+      <nav class="nav-links">
+        <a href="#care" data-i18n="navCare">Spécialités</a>
+        <a href="#team" data-i18n="navTeam">Équipe</a>
+        <a href="#visit" data-i18n="navVisit">Horaires</a>
+        <a href="#book" data-i18n="navBook">Rendez-vous</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="fr" class="active">FR</button>
+          <button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="ar">AR</button>
+        </div>
+        <a href="#book" class="btn btn-primary btn-sm" data-i18n="ctaBook">Prendre RDV</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-flagship">
+      <div class="container">
+        <div class="hero-top-meta">
+          <span class="status-dot" id="clinicStatus">Ouvert aujourd'hui · 08:30 – 19:00</span>
+          <span class="mono-meta" data-i18n="addressShort">Av. Habib Bourguiba · Tunis</span>
+        </div>
+
+        <div class="hero-flagship-grid">
+          <div data-reveal>
+            <span class="kicker" data-i18n="heroKicker">Médecine générale · Dentaire · Pédiatrie</span>
+            <h1 class="serif hero-title" data-i18n-html="heroTitleHtml">Une médecine <em>attentive</em>, dans un espace apaisant.</h1>
+            <p class="lead" data-i18n="heroSub">Consultations organisées sur rendez-vous du lundi au samedi. Demandez votre créneau directement sur WhatsApp sans attente au téléphone.</p>
+            <div class="hero-cta-row">
+              <a href="#book" class="btn btn-primary" data-i18n="heroBtn1">Demander un rendez-vous</a>
+              <a href="#care" class="link-arrow" data-i18n="heroBtn2">Consulter les soins</a>
+            </div>
+          </div>
+
+          <div data-reveal>
+            <div class="photo-frame">
+              <img src="../../assets/img/clinic-hero.jpg" alt="Accueil calme et lumineux de la Clinique El Nour">
+            </div>
+            <div class="photo-caption">
+              <span data-i18n="capL">Accueil &amp; salle d'attente</span>
+              <span>+216 71 000 000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="care" class="section section-alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="kicker" data-i18n="careKicker">Pôles de soins</span>
+            <h2 class="serif" data-i18n-html="careTitleHtml">Consultations &amp; <em>actes courants</em></h2>
+          </div>
+          <p data-i18n="careSub">Sélectionnez une spécialité pour consulter les actes principaux et la durée indicative de chaque séance.</p>
+        </div>
+
+        <div class="tab-bar" id="specialtyTabs" role="tablist"></div>
+        <div class="procedure-list" id="procedureList"></div>
+      </div>
+    </section>
+
+    <section id="space" class="section">
+      <div class="container split-2" data-reveal>
+        <div class="photo-frame">
+          <img src="../../assets/img/clinic-detail.jpg" alt="Espace de consultation privé à la Clinique El Nour">
+        </div>
+        <div>
+          <span class="kicker" data-i18n="spaceKicker">L'approche du cabinet</span>
+          <h2 class="serif" style="margin-bottom:20px" data-i18n-html="spaceTitleHtml">Prendre le temps <em>d'écouter chaque patient</em></h2>
+          <p class="lead" style="margin-bottom:28px" data-i18n="spaceSub">Stérilisation aux normes européennes, dossier médical suivi sur la durée et ponctualité réelle pour limiter l'attente.</p>
+          <div class="pull-quote">
+            <p data-i18n="revText">« Un lieu étonnamment calme, des explications claires et un créneau confirmé sur WhatsApp en quelques minutes. »</p>
+            <cite data-i18n="revAuthor">— Amira K., patiente depuis 2024</cite>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="section section-alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="kicker" data-i18n="teamKicker">Équipe médicale</span>
+            <h2 class="serif" data-i18n-html="teamTitleHtml">Les praticiens <em>du cabinet</em></h2>
+          </div>
+        </div>
+
+        <div class="doctors-grid" data-reveal>
+          <article class="doc-card">
+            <h3 class="serif">Dr. Sonia Ben Ali</h3>
+            <div class="doc-role" data-i18n="d1Role">Médecine générale · 14 ans</div>
+            <p data-i18n="d1Bio">Diplômée de la Faculté de Médecine de Tunis. Médecine familiale, bilans annuels et prévention.</p>
+          </article>
+          <article class="doc-card">
+            <h3 class="serif">Dr. Karim Mansour</h3>
+            <div class="doc-role" data-i18n="d2Role">Chirurgie dentaire · 10 ans</div>
+            <p data-i18n="d2Bio">Soins conservateurs, prothèses esthétiques naturelles et prise en charge douce des patients anxieux.</p>
+          </article>
+          <article class="doc-card">
+            <h3 class="serif">Dr. Nadia Trabelsi</h3>
+            <div class="doc-role" data-i18n="d3Role">Pédiatrie · 12 ans</div>
+            <p data-i18n="d3Bio">Suivi du nourrisson à l'adolescent, vaccinations et accompagnement clair des jeunes parents.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="section">
+      <div class="container split-2 top" data-reveal>
+        <div>
+          <span class="kicker" data-i18n="visitKicker">Horaires &amp; accès</span>
+          <h2 class="serif" style="margin-bottom:24px" data-i18n-html="visitTitleHtml">Préparer votre <em>visite</em></h2>
+          <p class="lead" data-i18n="visitSub">Accès ascenseur, stationnement à proximité et accueil en français, anglais et arabe.</p>
+        </div>
+        <ul class="hours-table">
+          <li><span data-i18n="days1">Lundi – Vendredi</span><strong>08:30 – 19:00</strong></li>
+          <li><span data-i18n="days2">Samedi</span><strong>09:00 – 14:00</strong></li>
+          <li><span data-i18n="days3">Dimanche</span><strong data-i18n="closed">Fermé</strong></li>
+          <li><span data-i18n="addrLabel">Adresse</span><strong data-i18n="addressShort">Av. Habib Bourguiba · Tunis</strong></li>
+          <li><span data-i18n="langLabel">Langues</span><strong>FR · EN · AR</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="book" class="section section-dark">
+      <div class="container inquiry-grid" data-reveal>
+        <div>
+          <span class="kicker" data-i18n="bkKicker">Rendez-vous</span>
+          <h2 class="serif" data-i18n-html="bkTitleHtml">Demander un <em>créneau</em></h2>
+          <p class="lead" style="margin-top:16px" data-i18n="bkSub">Indiquez votre spécialité et votre date préférée pour envoyer un message pré-rempli au secrétariat sur WhatsApp.</p>
+        </div>
+        <form class="line-form" id="clinicForm">
+          <label>
+            <span data-i18n="fName">Nom complet</span>
+            <input type="text" name="name" required placeholder="Mohamed Ali">
+          </label>
+          <label>
+            <span data-i18n="fSpec">Spécialité</span>
+            <select name="service">
+              <option value="General" data-i18n="tabGeneral">Médecine générale</option>
+              <option value="Dental" data-i18n="tabDental">Soins dentaires</option>
+              <option value="Pediatrics" data-i18n="tabPed">Pédiatrie</option>
+              <option value="Urgent" data-i18n="tabUrg">Urgence du jour</option>
+            </select>
+          </label>
+          <label>
+            <span data-i18n="fDate">Date souhaitée</span>
+            <input type="date" name="date" required>
+          </label>
+          <div>
+            <button type="submit" class="btn btn-wa" data-i18n="fSubmit">Confirmer sur WhatsApp</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom" style="padding-top:0">
+      <span>© 2026 Clinique El Nour (Modèle de démonstration)</span>
+      <a href="../../index.html">Design : ibrahim.dev</a>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/main.js"></script>
+  <script>
+    const clinicI18n = {
+      fr: {
+        banner: "Démonstration Studio — ibrahim.dev", back: "Retour au portfolio", brand: "Clinique El Nour",
+        navCare: "Spécialités", navTeam: "Équipe", navVisit: "Horaires", navBook: "Rendez-vous", ctaBook: "Prendre RDV",
+        addressShort: "Av. Habib Bourguiba · Tunis",
+        heroKicker: "Médecine générale · Dentaire · Pédiatrie",
+        heroTitleHtml: "Une médecine <em>attentive</em>, dans un espace apaisant.",
+        heroSub: "Consultations organisées sur rendez-vous du lundi au samedi. Demandez votre créneau directement sur WhatsApp sans attente au téléphone.",
+        heroBtn1: "Demander un rendez-vous", heroBtn2: "Consulter les soins", capL: "Accueil & salle d'attente",
+        careKicker: "Pôles de soins", careTitleHtml: "Consultations &amp; <em>actes courants</em>",
+        careSub: "Sélectionnez une spécialité pour consulter les actes principaux et la durée indicative de chaque séance.",
+        tabGeneral: "Médecine générale", tabDental: "Soins dentaires", tabPed: "Pédiatrie", tabUrg: "Urgence du jour",
+        spaceKicker: "L'approche du cabinet", spaceTitleHtml: "Prendre le temps <em>d'écouter chaque patient</em>",
+        spaceSub: "Stérilisation aux normes européennes, dossier médical suivi sur la durée et ponctualité réelle pour limiter l'attente.",
+        revText: "« Un lieu étonnamment calme, des explications claires et un créneau confirmé sur WhatsApp en quelques minutes. »",
+        revAuthor: "— Amira K., patiente depuis 2024",
+        teamKicker: "Équipe médicale", teamTitleHtml: "Les praticiens <em>du cabinet</em>",
+        d1Role: "Médecine générale · 14 ans", d1Bio: "Diplômée de la Faculté de Médecine de Tunis. Médecine familiale, bilans annuels et prévention.",
+        d2Role: "Chirurgie dentaire · 10 ans", d2Bio: "Soins conservateurs, prothèses esthétiques naturelles et prise en charge douce des patients anxieux.",
+        d3Role: "Pédiatrie · 12 ans", d3Bio: "Suivi du nourrisson à l'adolescent, vaccinations et accompagnement clair des jeunes parents.",
+        visitKicker: "Horaires & accès", visitTitleHtml: "Préparer votre <em>visite</em>",
+        visitSub: "Accès ascenseur, stationnement à proximité et accueil en français, anglais et arabe.",
+        days1: "Lundi – Vendredi", days2: "Samedi", days3: "Dimanche", closed: "Fermé", addrLabel: "Adresse", langLabel: "Langues",
+        bkKicker: "Rendez-vous", bkTitleHtml: "Demander un <em>créneau</em>",
+        bkSub: "Indiquez votre spécialité et votre date préférée pour envoyer un message pré-rempli au secrétariat sur WhatsApp.",
+        fName: "Nom complet", fSpec: "Spécialité", fDate: "Date souhaitée", fSubmit: "Confirmer sur WhatsApp",
+        openNow: "Ouvert maintenant", closedNow: "Fermé actuellement"
+      },
+      en: {
+        banner: "Studio Demo — ibrahim.dev", back: "Back to portfolio", brand: "El Nour Clinic",
+        navCare: "Specialties", navTeam: "Team", navVisit: "Hours", navBook: "Booking", ctaBook: "Book Visit",
+        addressShort: "Av. Habib Bourguiba · Tunis",
+        heroKicker: "General · Dental · Pediatrics",
+        heroTitleHtml: "Attentive medicine in a <em>calm setting</em>.",
+        heroSub: "Appointment-based consultations Monday through Saturday. Request your preferred time on WhatsApp without holding on the phone.",
+        heroBtn1: "Request an appointment", heroBtn2: "View treatments", capL: "Reception & waiting lounge",
+        careKicker: "Areas of care", careTitleHtml: "Consultations &amp; <em>treatments</em>",
+        careSub: "Select a specialty to view core procedures and indicative session lengths.",
+        tabGeneral: "General medicine", tabDental: "Dental care", tabPed: "Pediatrics", tabUrg: "Same-day urgent",
+        spaceKicker: "Our approach", spaceTitleHtml: "Taking time to <em>listen carefully</em>",
+        spaceSub: "European sterilization standards, continuous medical records, and disciplined scheduling to minimize waiting.",
+        revText: "“A remarkably calm place, clear explanations, and an appointment confirmed on WhatsApp in minutes.”",
+        revAuthor: "— Amira K., patient since 2024",
+        teamKicker: "Medical team", teamTitleHtml: "Meet the <em>practitioners</em>",
+        d1Role: "General Practice · 14 yrs", d1Bio: "Graduate of the Faculty of Medicine of Tunis. Family medicine, check-ups, and prevention.",
+        d2Role: "Dental Surgery · 10 yrs", d2Bio: "Restorative dentistry, natural prosthetics, and gentle care for anxious patients.",
+        d3Role: "Pediatrics · 12 yrs", d3Bio: "Care from infancy through adolescence with reassuring guidance for parents.",
+        visitKicker: "Hours & access", visitTitleHtml: "Plan your <em>visit</em>",
+        visitSub: "Elevator access, nearby parking, and care in French, English, and Arabic.",
+        days1: "Monday – Friday", days2: "Saturday", days3: "Sunday", closed: "Closed", addrLabel: "Address", langLabel: "Languages",
+        bkKicker: "Appointment", bkTitleHtml: "Request a <em>slot</em>",
+        bkSub: "Pick your specialty and preferred date to open a pre-filled WhatsApp message with reception.",
+        fName: "Full name", fSpec: "Specialty", fDate: "Preferred date", fSubmit: "Confirm on WhatsApp",
+        openNow: "Open now", closedNow: "Currently closed"
+      },
+      ar: {
+        banner: "نموذج استوديو — ibrahim.dev", back: "العودة إلى الأعمال", brand: "عيادة النور",
+        navCare: "الاختصاصات", navTeam: "الفريق", navVisit: "الأوقات", navBook: "الحجز", ctaBook: "احجز موعداً",
+        addressShort: "شارع الحبيب بورقيبة · تونس",
+        heroKicker: "طب عام · أسنان · أطفال",
+        heroTitleHtml: "رعاية طبية <em>دقيقة</em> في فضاء هادئ.",
+        heroSub: "استشارات بمواعيد منظمة من الإثنين إلى السبت. اطلب موعدك مباشرة عبر واتساب دون انتظار على الهاتف.",
+        heroBtn1: "طلب موعد", heroBtn2: "استعراض العلاجات", capL: "الاستقبال وقاعة الانتظار",
+        careKicker: "أقسام الرعاية", careTitleHtml: "الاستشارات <em>والخدمات الأساسية</em>",
+        careSub: "اختر اختصاصاً للاطلاع على الخدمات المتاحة والمدة التقديرية لكل جلسة.",
+        tabGeneral: "الطب العام", tabDental: "طب الأسنان", tabPed: "طب الأطفال", tabUrg: "الحالات المستعجلة",
+        spaceKicker: "نهج العيادة", spaceTitleHtml: "نخصص الوقت الكافي <em>لكل مريض</em>",
+        spaceSub: "تعقيم وفق المعايير الحديثة، ملفات متابعة دقيقة، والتزام بالمواعيد لتقليل وقت الانتظار.",
+        revText: "« مكان هادئ جداً، شروحات واضحة، وتأكيد موعد عبر واتساب في دقائق معدودة. »",
+        revAuthor: "— أميرة ك.، مراجعة منذ 2024",
+        teamKicker: "الفريق الطبي", teamTitleHtml: "أطباء <em>العيادة</em>",
+        d1Role: "طب عام · 14 سنة", d1Bio: "خريجة كلية الطب بتونس. طب عائلي وفحوصات دورية وطب وقائي.",
+        d2Role: "جراحة الأسنان · 10 سنوات", d2Bio: "علاجات تحفظية وتركيبات طبيعية وعناية هادئة بالمرضى.",
+        d3Role: "طب الأطفال · 12 سنة", d3Bio: "متابعة من الرضاعة حتى المراهقة مع إرشادات واضحة للأهل.",
+        visitKicker: "الأوقات والوصول", visitTitleHtml: "خطط <em>لزيارتك</em>",
+        visitSub: "مصعد متاح، مواقف قريبة، واستقبال بالفرنسية والإنجليزية والعربية.",
+        days1: "الإثنين – الجمعة", days2: "السبت", days3: "الأحد", closed: "مغلق", addrLabel: "العنوان", langLabel: "اللغات",
+        bkKicker: "حجز موعد", bkTitleHtml: "اطلب <em>موعداً</em>",
+        bkSub: "اختر الاختصاص والتاريخ المناسب لإرسال رسالة جاهزة إلى الاستقبال عبر واتساب.",
+        fName: "الاسم الكامل", fSpec: "الاختصاص", fDate: "التاريخ المناسب", fSubmit: "تأكيد عبر واتساب",
+        openNow: "مفتوح الآن", closedNow: "مغلق حالياً"
+      }
+    };
+
+    const procedures = {
+      general: [
+        { fr: ["Consultation générale", "Examen clinique, diagnostic et ordonnance.", "25 min"], en: ["General consultation", "Clinical exam, diagnosis, and prescription.", "25 min"], ar: ["استشارة عامة", "فحص سريري وتشخيص ووصفة علاجية.", "25 د"] },
+        { fr: ["Bilan préventif complet", "Analyse de routine, tension, suivi chronique.", "40 min"], en: ["Preventive check-up", "Routine screening, blood pressure, chronic follow-up.", "40 min"], ar: ["فحص وقائي شامل", "فحوصات دورية ومتابعة الأمراض المزمنة.", "40 د"] },
+        { fr: ["Certificat médical", "Aptitude sportive, professionnelle ou scolaire.", "15 min"], en: ["Medical certificate", "Sports, work, or school clearance.", "15 min"], ar: ["شهادة طبية", "شهادة للرياضة أو العمل أو الدراسة.", "15 د"] }
+      ],
+      dental: [
+        { fr: ["Détartrage & polissage", "Nettoyage ultrasonique doux et bilan gencives.", "35 min"], en: ["Scaling & polishing", "Gentle ultrasonic cleaning and gum check.", "35 min"], ar: ["تنظيف وتلميع الأسنان", "تنظيف بالموجات وفحص صحة اللثة.", "35 د"] },
+        { fr: ["Soin conservateur", "Traitement des caries et composite teinte naturelle.", "45 min"], en: ["Restorative filling", "Cavity care with natural-shade composite.", "45 min"], ar: ["حشوات تجميلية", "علاج التسوس بمواد طبيعية اللون.", "45 د"] },
+        { fr: ["Bilan orthodontie & esthétique", "Étude du sourire et plan de traitement détaillé.", "30 min"], en: ["Smile & ortho assessment", "Comprehensive alignment and aesthetic plan.", "30 min"], ar: ["تقييم تقويم وتجميل", "خطة علاج واضحة لتجميل الابتسامة.", "30 د"] }
+      ],
+      ped: [
+        { fr: ["Suivi de croissance", "Poids, taille, développement moteur et conseils.", "30 min"], en: ["Growth check-up", "Weight, height, milestones, and parent Q&A.", "30 min"], ar: ["متابعة النمو", "الوزن والطول ومراحل التطور وإرشادات للأهل.", "30 د"] },
+        { fr: ["Calendrier vaccinal", "Préparation et suivi des vaccins obligatoires.", "20 min"], en: ["Vaccinations", "Scheduled pediatric immunizations.", "20 min"], ar: ["التلاقيح الدورية", "متابعة جدول اللقاحات للأطفال.", "20 د"] }
+      ],
+      urg: [
+        { fr: ["Douleur aiguë & fièvre", "Créneaux réservés chaque matin pour prise en charge rapide.", "20 min"], en: ["Acute pain & fever", "Morning slots held daily for prompt evaluation.", "20 min"], ar: ["ألم حاد أو حمى", "مواعيد يومية صباحية للحالات المستعجلة.", "20 د"] },
+        { fr: ["Urgence dentaire", "Soulagement immédiat et stabilisation.", "30 min"], en: ["Dental emergency", "Immediate pain relief and stabilization.", "30 min"], ar: ["طوارئ الأسنان", "تخفيف فوري للألم وتثبيت الحالة.", "30 د"] }
+      ]
+    };
+
+    let lang = "fr";
+    let activeTab = "general";
+
+    function updateOpenStatus() {
+      const el = document.getElementById("clinicStatus");
+      if (!el) return;
+      const t = clinicI18n[lang];
+      const now = new Date();
+      const utc = now.getTime() + now.getTimezoneOffset() * 60000;
+      const tunis = new Date(utc + 3600000);
+      const day = tunis.getDay();
+      const mins = tunis.getHours() * 60 + tunis.getMinutes();
+      const isOpen = (day >= 1 && day <= 5 && mins >= 510 && mins < 1140) || (day === 6 && mins >= 540 && mins < 840);
+      el.classList.toggle("closed", !isOpen);
+      el.textContent = isOpen ? `${t.openNow} · 08:30 – 19:00` : `${t.closedNow} · ${day === 0 ? t.days1 : "08:30"}`;
+    }
+
+    function renderCare() {
+      const t = clinicI18n[lang];
+      const tabs = [
+        ["general", t.tabGeneral],
+        ["dental", t.tabDental],
+        ["ped", t.tabPed],
+        ["urg", t.tabUrg]
+      ];
+      document.getElementById("specialtyTabs").innerHTML = tabs.map(([id, label]) =>
+        `<button type="button" class="tab-btn ${activeTab === id ? "active" : ""}" data-tab="${id}">${label}</button>`
+      ).join("");
+      document.querySelectorAll("[data-tab]").forEach((b) => b.addEventListener("click", () => {
+        activeTab = b.dataset.tab;
+        renderCare();
+      }));
+
+      document.getElementById("procedureList").innerHTML = procedures[activeTab].map((row) => {
+        const [title, desc, dur] = row[lang];
+        return `<div class="procedure-row"><strong>${title}</strong><p>${desc}</p><span>${dur}</span></div>`;
+      }).join("");
+    }
+
+    setupLang(clinicI18n, (l) => {
+      lang = l;
+      renderCare();
+      updateOpenStatus();
+    });
+
+    document.getElementById("clinicForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const d = new FormData(e.target);
+      openWA(`Bonjour Clinique El Nour, je souhaite demander un rendez-vous.\nNom : ${d.get("name")}\nSpécialité : ${d.get("service")}\nDate : ${d.get("date")}`);
+    });
+  </script>
+</body>
+</html>

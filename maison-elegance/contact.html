@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Maison Élégance · Tunis</title>
+  <meta name="description" content="Request a private interior design or bespoke furniture consultation with Maison Élégance in Tunis.">
+  <meta property="og:title" content="Contact — Maison Élégance">
+  <meta property="og:image" content="assets/img/hero-salon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand-wordmark"><strong>Maison Élégance</strong><span>Tunis · Interiors</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="about.html" data-i18n="navAbout">About</a>
+        <a href="services.html" data-i18n="navServices">Services</a>
+        <a href="portfolio.html" data-i18n="navPortfolio">Portfolio</a>
+        <a href="contact.html" class="active" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="nav-right">
+        <div class="lang-toggle"><button type="button" data-lang="en" class="active">EN</button><button type="button" data-lang="fr">FR</button></div>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Open menu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-top">
+      <span class="brand-wordmark"><strong>Maison Élégance</strong><span>Tunis · Interiors</span></span>
+      <button type="button" class="mobile-menu-close" id="mobileClose" aria-label="Close menu">×</button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="index.html" data-i18n="navHome">Home</a>
+      <a href="about.html" data-i18n="navAbout">About</a>
+      <a href="services.html" data-i18n="navServices">Services</a>
+      <a href="portfolio.html" data-i18n="navPortfolio">Portfolio</a>
+      <a href="contact.html" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="mobile-menu-foot"><span data-i18n="footAddr">[Showroom Address, Tunis]</span><span data-i18n="footPhone">[+216 XX XXX XXX]</span></div>
+  </aside>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <span class="eyebrow" data-i18n="heroEye">Private Consultation</span>
+          <h1 class="display" data-i18n-html="heroTitle">Begin a <em>conversation</em></h1>
+        </div>
+        <p class="lead" data-i18n="heroSub">Share a few details about your space, timeline, and desired services. We welcome appointments at our Tunis showroom or via WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid" data-reveal>
+        <div>
+          <span class="eyebrow" data-i18n="infoEye">Studio Coordinates</span>
+          <h2 class="display" style="margin-bottom:12px" data-i18n-html="infoTitle">Tunis <em>Showroom</em></h2>
+          <span class="placeholder-note" data-i18n="coordNote">[Replace placeholders below with confirmed client details]</span>
+
+          <ul class="info-table">
+            <li><span data-i18n="lblAddr">Address</span><strong data-i18n="footAddr">[Showroom Address, Tunis]</strong></li>
+            <li><span data-i18n="lblPhone">Telephone</span><strong data-i18n="footPhone">[+216 XX XXX XXX]</strong></li>
+            <li><span data-i18n="lblEmail">Email</span><strong data-i18n="footEmail">contact@maison-elegance.tn [to confirm]</strong></li>
+            <li><span data-i18n="lblHours">Hours</span><strong data-i18n="hoursVal">[Mon–Sat · By appointment]</strong></li>
+          </ul>
+
+          <div class="map-placeholder">
+            <span class="eyebrow" style="margin-bottom:0" data-i18n="mapEye">Location Map</span>
+            <p class="lead" style="font-size:0.88rem;max-width:34ch" data-i18n="mapDesc">[Embed confirmed Google Maps pin for Maison Élégance showroom in Tunis once exact address is provided.]</p>
+          </div>
+        </div>
+
+        <div>
+          <form class="studio-form" id="contactForm" novalidate>
+            <div class="form-row-2">
+              <label>
+                <span data-i18n="fName">Full Name *</span>
+                <input type="text" name="name" id="fName" autocomplete="name" placeholder="Your name" data-i18n-ph="phName">
+                <span class="field-error" data-i18n="errName">Please enter your name.</span>
+              </label>
+              <label>
+                <span data-i18n="fPhone">Phone / WhatsApp *</span>
+                <input type="tel" name="phone" id="fPhone" autocomplete="tel" placeholder="+216 XX XXX XXX">
+                <span class="field-error" data-i18n="errPhone">Please provide a phone or WhatsApp number.</span>
+              </label>
+            </div>
+
+            <div class="form-row-2">
+              <label>
+                <span data-i18n="fEmail">Email</span>
+                <input type="email" name="email" id="fEmail" autocomplete="email" placeholder="name@example.com">
+                <span class="field-error" data-i18n="errEmail">Please enter a valid email address.</span>
+              </label>
+              <label>
+                <span data-i18n="fService">Service of Interest</span>
+                <select name="service" id="fService">
+                  <option value="Interior Architecture" data-i18n="fServ1">Interior Architecture</option>
+                  <option value="Living & Bedroom Design" data-i18n="fServ2">Living &amp; Bedroom Design</option>
+                  <option value="Custom-Made Furniture" data-i18n="fServ3">Custom-Made Furniture</option>
+                  <option value="Complete Renovation" data-i18n="fServ4">Complete Renovation</option>
+                  <option value="Office & Commercial" data-i18n="fServ5">Office &amp; Commercial</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              <span data-i18n="fLocation">Project Neighborhood &amp; Approximate Area</span>
+              <input type="text" name="location" id="fLocation" placeholder="e.g. La Marsa, 240 m²" data-i18n-ph="phLoc">
+            </label>
+
+            <label>
+              <span data-i18n="fMsg">Project Details *</span>
+              <textarea name="message" id="fMsg" placeholder="Describe your space, goals, and target schedule…" data-i18n-ph="phMsg"></textarea>
+              <span class="field-error" data-i18n="errMsg">Please share a brief note about your project.</span>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-dark" data-i18n="submitBtn">Prepare WhatsApp Inquiry</button>
+              <span class="placeholder-note" data-i18n="honestNote">No backend database attached yet — validates &amp; opens WhatsApp with your brief.</span>
+            </div>
+
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col"><div class="brand-wordmark" style="margin-bottom:16px"><strong>Maison Élégance</strong><span>Tunis · Interiors</span></div><p class="lead" style="font-size:0.88rem;max-width:34ch" data-i18n="footTag"></p></div>
+        <div class="footer-col"><h4 data-i18n="footNav">Studio</h4><ul><li><a href="index.html" data-i18n="navHome">Home</a></li><li><a href="about.html" data-i18n="navAbout">About</a></li><li><a href="portfolio.html" data-i18n="navPortfolio">Portfolio</a></li><li><a href="contact.html" data-i18n="navContact">Contact</a></li></ul></div>
+        <div class="footer-col"><h4 data-i18n="footServ">Expertise</h4><ul><li><a href="services.html#architecture" data-i18n="fServ1">Interior Architecture</a></li><li><a href="services.html#living" data-i18n="fServ2">Living &amp; Bedroom Design</a></li><li><a href="services.html#furniture" data-i18n="fServ3">Custom-Made Furniture</a></li><li><a href="services.html#renovation" data-i18n="fServ4">Complete Renovation</a></li><li><a href="services.html#commercial" data-i18n="fServ5">Office &amp; Commercial</a></li></ul></div>
+        <div class="footer-col"><h4 data-i18n="footContact">Tunis Showroom</h4><ul><li data-i18n="footAddr">[Showroom Address, Tunis]</li><li data-i18n="footPhone">[+216 XX XXX XXX]</li><li data-i18n="footEmail">contact@maison-elegance.tn [to confirm]</li></ul></div>
+      </div>
+      <div class="footer-bottom"><span data-i18n="footRights">© 2026 Maison Élégance — Placeholder client build</span><span>EN / FR · Tunis</span></div>
+    </div>
+  </footer>
+
+  <a href="contact.html" class="wa-concierge" id="waConcierge" aria-label="Contact via WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.5 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.4zM12 22c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 0 1 2 12C2 6.5 6.5 2 12 2c2.7 0 5.2 1 7.1 2.9A9.9 9.9 0 0 1 22 12c0 5.5-4.5 10-10 10zm5.5-7.4c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.1-.8 1-1 1.2-.4.2-.7.1a8.1 8.1 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.5-.5.3-.5v-.5c-.1-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/></svg>
+    <span data-i18n="waLabel">WhatsApp</span>
+  </a>
+
+  <script src="assets/js/app.js"></script>
+  <script>
+    const cDict = {
+      en: {
+        heroEye: "Private Consultation", heroTitle: "Begin a <em>conversation</em>",
+        heroSub: "Share a few details about your space, timeline, and desired services. We welcome appointments at our Tunis showroom or via WhatsApp.",
+        infoEye: "Studio Coordinates", infoTitle: "Tunis <em>Showroom</em>",
+        coordNote: "[Replace placeholders below with confirmed client details]",
+        lblAddr: "Address", lblPhone: "Telephone", lblEmail: "Email", lblHours: "Hours",
+        hoursVal: "[Mon–Sat · By appointment]",
+        mapEye: "Location Map", mapDesc: "[Embed confirmed Google Maps pin for Maison Élégance showroom in Tunis once exact address is provided.]",
+        fName: "Full Name *", phName: "Your name", errName: "Please enter your name.",
+        fPhone: "Phone / WhatsApp *", errPhone: "Please provide a phone or WhatsApp number.",
+        fEmail: "Email", errEmail: "Please enter a valid email address.",
+        fService: "Service of Interest",
+        fLocation: "Project Neighborhood & Approximate Area", phLoc: "e.g. La Marsa, 240 m²",
+        fMsg: "Project Details *", phMsg: "Describe your space, goals, and target schedule…", errMsg: "Please share a brief note about your project.",
+        submitBtn: "Prepare WhatsApp Inquiry",
+        honestNote: "No backend database attached yet — validates & opens WhatsApp with your brief.",
+        sentMsg: "Brief validated. Opening WhatsApp with your consultation message — remember to replace STUDIO_WHATSAPP_PLACEHOLDER in assets/js/app.js before going live."
+      },
+      fr: {
+        heroEye: "Consultation privée", heroTitle: "Entamer un <em>échange</em>",
+        heroSub: "Partagez quelques détails sur votre espace, votre calendrier et les services envisagés. Rendez-vous sur place à Tunis ou via WhatsApp.",
+        infoEye: "Coordonnées", infoTitle: "Showroom <em>de Tunis</em>",
+        coordNote: "[Remplacer les mentions entre crochets par les coordonnées confirmées]",
+        lblAddr: "Adresse", lblPhone: "Téléphone", lblEmail: "E-mail", lblHours: "Horaires",
+        hoursVal: "[Lun–Sam · Sur rendez-vous]",
+        mapEye: "Plan d'accès", mapDesc: "[Intégrer le lien Google Maps exact du showroom Maison Élégance à Tunis une fois l'adresse confirmée.]",
+        fName: "Nom complet *", phName: "Votre nom", errName: "Veuillez saisir votre nom.",
+        fPhone: "Téléphone / WhatsApp *", errPhone: "Veuillez indiquer un numéro de contact.",
+        fEmail: "E-mail", errEmail: "Veuillez saisir une adresse e-mail valide.",
+        fService: "Service souhaité",
+        fLocation: "Quartier & surface approximative", phLoc: "Ex. La Marsa, 240 m²",
+        fMsg: "Détails du projet *", phMsg: "Décrivez votre lieu, vos envies et votre calendrier…", errMsg: "Veuillez décrire brièvement votre projet.",
+        submitBtn: "Préparer la demande WhatsApp",
+        honestNote: "Aucun serveur backend connecté — le formulaire valide et ouvre WhatsApp avec votre brief.",
+        sentMsg: "Demande validée. Ouverture de WhatsApp avec votre brief — pensez à remplacer STUDIO_WHATSAPP_PLACEHOLDER dans assets/js/app.js avant mise en ligne."
+      }
+    };
+
+    let lang = "en";
+    MaisonElegance.init(cDict, (l) => { lang = l; });
+
+    const form = document.getElementById("contactForm");
+    const statusEl = document.getElementById("formStatus");
+
+    function setErr(input, hasErr) {
+      input.closest("label").classList.toggle("has-error", hasErr);
+    }
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("fName");
+      const phone = document.getElementById("fPhone");
+      const email = document.getElementById("fEmail");
+      const msg = document.getElementById("fMsg");
+
+      const badName = name.value.trim().length < 2;
+      const badPhone = phone.value.trim().length < 6;
+      const badEmail = email.value.trim() !== "" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim());
+      const badMsg = msg.value.trim().length < 8;
+
+      setErr(name, badName);
+      setErr(phone, badPhone);
+      setErr(email, badEmail);
+      setErr(msg, badMsg);
+
+      if (badName || badPhone || badEmail || badMsg) {
+        statusEl.classList.remove("show");
+        return;
+      }
+
+      const service = document.getElementById("fService").value;
+      const loc = document.getElementById("fLocation").value.trim() || "—";
+      const brief = `Maison Élégance — Consultation Request\nName: ${name.value.trim()}\nPhone: ${phone.value.trim()}\nEmail: ${email.value.trim() || "—"}\nService: ${service}\nLocation/Area: ${loc}\nDetails: ${msg.value.trim()}`;
+
+      statusEl.textContent = cDict[lang].sentMsg;
+      statusEl.classList.add("show");
+      MaisonElegance.openWhatsApp(brief);
+    });
+  </script>
+</body>
+</html>

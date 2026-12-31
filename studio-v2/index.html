@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ibrahim.dev — Studio Web · Cliniques, Boutiques &amp; Cafés</title>
+  <meta name="description" content="Studio web indépendant en Tunisie. Sites sobres, rapides et trilingues (FR/EN/AR) pour cliniques, boutiques et cafés.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="studio">
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="topbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>ibrahim.dev</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work" data-i18n="navWork">Projets</a>
+        <a href="#estimator" data-i18n="navEstimator">Estimateur</a>
+        <a href="#packages" data-i18n="navPackages">Formules</a>
+        <a href="#process" data-i18n="navProcess">Méthode</a>
+        <a href="#faq" data-i18n="navFaq">Questions</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="fr" class="active">FR</button>
+          <button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="ar">AR</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <aside class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <div class="mobile-nav-head">
+      <span class="brand"><span class="brand-mark"></span><span>ibrahim.dev</span></span>
+      <button type="button" class="mobile-nav-close" id="mobileNavClose" aria-label="Close">×</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="#work" data-i18n="navWork">Projets</a>
+      <a href="#estimator" data-i18n="navEstimator">Estimateur</a>
+      <a href="#packages" data-i18n="navPackages">Formules</a>
+      <a href="#process" data-i18n="navProcess">Méthode</a>
+      <a href="#faq" data-i18n="navFaq">Questions</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="mobile-nav-foot">
+      <div>WhatsApp : <strong>+216 23 961 519</strong></div>
+      <div>D17 : <strong>23 961 519</strong></div>
+    </div>
+  </aside>
+
+  <main id="top">
+    <section class="hero-flagship">
+      <div class="container">
+        <div class="hero-top-meta">
+          <span class="status-dot" data-i18n="avail">Disponible pour nouveaux projets</span>
+          <span class="mono-meta" data-i18n="coords">36.8° N · Tunis · Sousse · Monastir · Sfax · Bizerte</span>
+        </div>
+
+        <div class="hero-flagship-grid">
+          <div data-reveal>
+            <span class="kicker" data-i18n="heroKicker">Studio indépendant — Web &amp; Mobile</span>
+            <h1 class="serif hero-title" data-i18n-html="heroTitleHtml">Des sites <em>sobres et précis</em> pour les maisons qui comptent.</h1>
+            <p class="lead" data-i18n="heroSub">Je conçois des sites rapides, multilingues (FR · EN · AR) et orientés conversion pour les cliniques, boutiques et cafés exigeants en Tunisie.</p>
+            <div class="hero-cta-row">
+              <a href="#work" class="btn btn-primary" data-i18n="heroBtn1">Explorer les études de cas</a>
+              <a href="#estimator" class="link-arrow" data-i18n="heroBtn2">Estimer un projet</a>
+            </div>
+          </div>
+
+          <div data-reveal>
+            <div class="photo-frame">
+              <img src="assets/img/clinic-detail.jpg" alt="Sunlit minimalist architectural interior">
+            </div>
+            <div class="photo-caption">
+              <span data-i18n="heroCapL">ibrahim.dev — Édition Studio</span>
+              <span data-i18n="heroCapR">Tunisie · UTC+1</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ledger" data-reveal>
+          <div class="ledger-cell">
+            <span data-i18n="led1L">Livraison</span>
+            <strong data-i18n="led1V">48–72h dès réception des infos</strong>
+          </div>
+          <div class="ledger-cell">
+            <span data-i18n="led2L">Langues</span>
+            <strong data-i18n="led2V">Français · English · العربية</strong>
+          </div>
+          <div class="ledger-cell">
+            <span data-i18n="led3L">Paiement</span>
+            <strong data-i18n="led3V">D17 uniquement (23 961 519)</strong>
+          </div>
+          <div class="ledger-cell">
+            <span data-i18n="led4L">Validation</span>
+            <strong data-i18n="led4V">Aperçu complet avant livraison</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="kicker" data-i18n="workKicker">Sélection 2026</span>
+            <h2 class="serif" data-i18n-html="workTitleHtml">Trois architectures <em>prêtes à adapter</em></h2>
+          </div>
+          <p data-i18n="workSub">Chaque modèle est pensé pour la lecture sur téléphone, livré avec un aperçu interactif avant la mise en ligne finale.</p>
+        </div>
+
+        <div class="work-showcase">
+          <article class="case-card" data-reveal>
+            <a href="demos/clinic/index.html" class="photo-frame">
+              <img src="assets/img/clinic-hero.jpg" alt="Clinique El Nour reception lounge">
+            </a>
+            <div class="case-index-row">
+              <span class="mono-meta" data-i18n="c1Meta">Santé · Rendez-vous WhatsApp</span>
+              <span class="case-num">01</span>
+            </div>
+            <h3 class="serif" data-i18n="c1Title">Clinique El Nour</h3>
+            <p data-i18n="c1Desc">Cabinet médical et dentaire avec onglets par spécialité, statut d'ouverture en direct et demande de rendez-vous pré-remplie.</p>
+            <div class="case-actions">
+              <a href="demos/clinic/index.html" class="link-arrow" data-i18n="openLive">Ouvrir le site</a>
+              <button type="button" class="case-quick-btn" data-open-case="clinic" data-i18n="quickView">Fiche projet</button>
+            </div>
+          </article>
+
+          <article class="case-card" data-reveal>
+            <a href="demos/shop/index.html" class="photo-frame">
+              <img src="assets/img/shop-hero.jpg" alt="Maison Sol concept store still life">
+            </a>
+            <div class="case-index-row">
+              <span class="mono-meta" data-i18n="c2Meta">Commerce · Catalogue &amp; panier</span>
+              <span class="case-num">02</span>
+            </div>
+            <h3 class="serif" data-i18n="c2Title">Maison Sol</h3>
+            <p data-i18n="c2Desc">Concept store éditorial avec tri, aperçu rapide produit, barre de livraison offerte et commande directe sur WhatsApp.</p>
+            <div class="case-actions">
+              <a href="demos/shop/index.html" class="link-arrow" data-i18n="openLive">Ouvrir le site</a>
+              <button type="button" class="case-quick-btn" data-open-case="shop" data-i18n="quickView">Fiche projet</button>
+            </div>
+          </article>
+
+          <article class="case-card" data-reveal>
+            <a href="demos/cafe/index.html" class="photo-frame">
+              <img src="assets/img/cafe-hero.jpg" alt="Dar Café espresso and croissant on travertine">
+            </a>
+            <div class="case-index-row">
+              <span class="mono-meta" data-i18n="c3Meta">Hospitalité · Menu digital</span>
+              <span class="case-num">03</span>
+            </div>
+            <h3 class="serif" data-i18n="c3Title">Dar Café</h3>
+            <p data-i18n="c3Desc">Menu digital de café de spécialité avec filtrage instantané, panier à emporter et horaires clairs.</p>
+            <div class="case-actions">
+              <a href="demos/cafe/index.html" class="link-arrow" data-i18n="openLive">Ouvrir le site</a>
+              <button type="button" class="case-quick-btn" data-open-case="cafe" data-i18n="quickView">Fiche projet</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="estimator" class="section section-alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="kicker" data-i18n="estKicker">Estimateur interactif</span>
+            <h2 class="serif" data-i18n-html="estTitleHtml">Composez votre <em>budget transparent</em></h2>
+          </div>
+          <p data-i18n="estSub">Estimation immédiate en dinar tunisien avec répartition de l'acompte D17 (50 % au lancement, solde avant publication).</p>
+        </div>
+
+        <div class="estimator-grid" data-reveal>
+          <div class="estimator-controls">
+            <div>
+              <span class="est-group-label" data-i18n="estBaseLabel">1. Format du site</span>
+              <div class="est-options">
+                <button type="button" class="est-opt" data-est-base="150" data-name="Starter">
+                  <strong data-i18n="estB1">Starter</strong>
+                  <span data-i18n="estB1Sub">1 page · essentiel</span>
+                </button>
+                <button type="button" class="est-opt active" data-est-base="300" data-name="Business">
+                  <strong data-i18n="estB2">Business</strong>
+                  <span data-i18n="estB2Sub">Complet · conversion</span>
+                </button>
+                <button type="button" class="est-opt" data-est-base="500" data-name="Sur mesure">
+                  <strong data-i18n="estB3">Sur mesure</strong>
+                  <span data-i18n="estB3Sub">Multi-pages · étendu</span>
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <span class="est-group-label" data-i18n="estLangLabel">2. Langues incluses</span>
+              <div class="est-options two">
+                <button type="button" class="est-opt active" data-est-lang="0">
+                  <strong data-i18n="estL1">1 langue</strong>
+                  <span data-i18n="estL1Sub">FR, EN ou AR</span>
+                </button>
+                <button type="button" class="est-opt" data-est-lang="60">
+                  <strong data-i18n="estL3">Trilingue (FR/EN/AR)</strong>
+                  <span data-i18n="estL3Sub">Avec miroir RTL arabe</span>
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <span class="est-group-label" data-i18n="estAddLabel">3. Options (facultatif)</span>
+              <div class="est-addons">
+                <label class="est-check">
+                  <span class="est-check-left">
+                    <input type="checkbox" data-addon-price="50" data-addon-label="SEO local &amp; Google Maps">
+                    <span data-i18n="estA1">Pack SEO local &amp; fiche Google Maps</span>
+                  </span>
+                  <span class="est-check-price">+50 DT</span>
+                </label>
+                <label class="est-check">
+                  <span class="est-check-left">
+                    <input type="checkbox" data-addon-price="80" data-addon-label="Catalogue étendu (+20 articles)">
+                    <span data-i18n="estA2">Catalogue étendu (+20 articles / soins)</span>
+                  </span>
+                  <span class="est-check-price">+80 DT</span>
+                </label>
+                <label class="est-check">
+                  <span class="est-check-left">
+                    <input type="checkbox" data-addon-price="40" data-addon-label="Suivi 30 jours">
+                    <span data-i18n="estA3">Suivi &amp; modifications pendant 30 jours</span>
+                  </span>
+                  <span class="est-check-price">+40 DT</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <aside class="est-summary">
+            <div class="est-summary-kicker" data-i18n="estSumKicker">Estimation indicative</div>
+            <div class="est-total" id="estTotal">300<small>DT</small></div>
+            <div class="est-breakdown">
+              <div class="est-row">
+                <span data-i18n="estRowDep">Acompte D17 (50 %)</span>
+                <strong id="estDeposit">150 DT</strong>
+              </div>
+              <div class="est-row">
+                <span data-i18n="estRowBal">Solde avant mise en ligne</span>
+                <strong id="estBalance">150 DT</strong>
+              </div>
+              <div class="est-row">
+                <span data-i18n="estRowTime">Délai (après vos infos)</span>
+                <strong id="estTime">48–72h</strong>
+              </div>
+            </div>
+            <button type="button" class="btn btn-wa btn-full" id="estSendBtn" data-i18n="estCta">Envoyer ce devis sur WhatsApp</button>
+            <p class="est-note" data-i18n="estNote">Règlement exclusivement par D17 au 23 961 519. Nom de domaine optionnel (.tn / .com) payé directement au nom du client.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="packages" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="kicker" data-i18n="pkgKicker">Formules fixes</span>
+            <h2 class="serif" data-i18n-html="pkgTitleHtml">Trois cadres <em>clairs et sans surprise</em></h2>
+          </div>
+          <p data-i18n="pkgSub">Aucune mensualité cachée pour l'hébergement statique. Tous les tarifs incluent un aperçu fonctionnel avant validation finale.</p>
+        </div>
+
+        <div class="packages-grid" data-reveal>
+          <div class="pkg-col">
+            <div class="pkg-top">
+              <span class="mono-meta" data-i18n="pkg1Tag">Essentiel</span>
+              <span class="case-num">I</span>
+            </div>
+            <h3 class="serif" data-i18n="pkg1Name">Starter</h3>
+            <div class="pkg-price">150 <span>DT</span></div>
+            <p class="pkg-desc" data-i18n="pkg1Desc">Présence en ligne sobre et immédiate pour cabinet solo ou petit commerce.</p>
+            <ul class="pkg-list">
+              <li data-i18n="pkg1F1">Page unique responsive mobile-first</li>
+              <li data-i18n="pkg1F2">Horaires, adresse, Google Maps &amp; contact</li>
+              <li data-i18n="pkg1F3">Bouton WhatsApp pré-rempli</li>
+              <li data-i18n="pkg1F4">1 langue (FR, EN ou AR)</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-full" data-i18n="pkgSelect">Choisir cette formule</a>
+          </div>
+
+          <div class="pkg-col featured">
+            <div class="pkg-top">
+              <span class="mono-meta" data-i18n="pkg2Tag">Recommandé</span>
+              <span class="case-num" style="color:rgba(244,242,236,0.6)">II</span>
+            </div>
+            <h3 class="serif" data-i18n="pkg2Name">Business</h3>
+            <div class="pkg-price">300 <span>DT</span></div>
+            <p class="pkg-desc" data-i18n="pkg2Desc">Site complet conçu pour transformer les visiteurs en rendez-vous ou commandes.</p>
+            <ul class="pkg-list">
+              <li data-i18n="pkg2F1">Architecture complète clinique, boutique ou café</li>
+              <li data-i18n="pkg2F2">Prise de RDV, panier ou menu WhatsApp</li>
+              <li data-i18n="pkg2F3">Jusqu'à 3 langues avec RTL arabe</li>
+              <li data-i18n="pkg2F4">Hébergement gratuit &amp; base SEO locale</li>
+            </ul>
+            <a href="#contact" class="btn btn-light-outline btn-full" data-i18n="pkgSelect">Choisir cette formule</a>
+          </div>
+
+          <div class="pkg-col">
+            <div class="pkg-top">
+              <span class="mono-meta" data-i18n="pkg3Tag">Étendu</span>
+              <span class="case-num">III</span>
+            </div>
+            <h3 class="serif" data-i18n="pkg3Name">Sur mesure</h3>
+            <div class="pkg-price">500 <span>DT</span></div>
+            <p class="pkg-desc" data-i18n="pkg3Desc">Solution multi-pages pour enseignes avec catalogue large et accompagnement.</p>
+            <ul class="pkg-list">
+              <li data-i18n="pkg3F1">Design multi-pages personnalisé</li>
+              <li data-i18n="pkg3F2">Catalogue étendu (30+ articles)</li>
+              <li data-i18n="pkg3F3">Suivi analytique de base</li>
+              <li data-i18n="pkg3F4">30 jours d'ajustements inclus</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-full" data-i18n="pkgSelect">Choisir cette formule</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section section-alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="kicker" data-i18n="procKicker">Méthode de travail</span>
+            <h2 class="serif" data-i18n-html="procTitleHtml">Quatre étapes, <em>aucune zone grise</em></h2>
+          </div>
+          <p data-i18n="procSub">Le délai de 48 à 72 heures démarre strictement après réception de l'ensemble de vos éléments.</p>
+        </div>
+
+        <div class="phase-grid" data-reveal>
+          <div class="phase-cell">
+            <div class="phase-num">01</div>
+            <h3 data-i18n="ph1T">Brief &amp; contenus</h3>
+            <p data-i18n="ph1D">Vous partagez logo, photos, tarifs, horaires, adresse et numéro WhatsApp.</p>
+          </div>
+          <div class="phase-cell">
+            <div class="phase-num">02</div>
+            <h3 data-i18n="ph2T">Lancement du chrono</h3>
+            <p data-i18n="ph2D">Dès que tout est reçu, le compte à rebours 48–72h commence et la conception démarre.</p>
+          </div>
+          <div class="phase-cell">
+            <div class="phase-num">03</div>
+            <h3 data-i18n="ph3T">Aperçu &amp; retours</h3>
+            <p data-i18n="ph3D">Vous recevez un lien de prévisualisation avant la fin du délai pour commenter chaque détail.</p>
+          </div>
+          <div class="phase-cell">
+            <div class="phase-num">04</div>
+            <h3 data-i18n="ph4T">Solde D17 &amp; publication</h3>
+            <p data-i18n="ph4D">Après ajustements finaux et règlement du solde D17 (23 961 519), le site passe en ligne.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container faq-wrap" data-reveal>
+        <div>
+          <span class="kicker" data-i18n="faqKicker">Questions fréquentes</span>
+          <h2 class="serif" data-i18n-html="faqTitleHtml">Ce que nos clients <em>demandent souvent</em></h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger">
+              <span data-i18n="faq1Q">Quand commence exactement le délai de 48–72h ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel"><p data-i18n="faq1A">Le chronomètre démarre uniquement une fois que vous avez envoyé toutes vos informations : logo, photos, textes/tarifs, horaires, adresse et numéro WhatsApp. Cela garantit un délai réaliste et respecté.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger">
+              <span data-i18n="faq2Q">Comment se passe le paiement par D17 ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel"><p data-i18n="faq2A">Nous acceptons uniquement le paiement via D17 au 23 961 519 : 50 % d'acompte pour démarrer le projet, et les 50 % restants après validation de l'aperçu, juste avant la mise en ligne définitive.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger">
+              <span data-i18n="faq3Q">Puis-je demander des modifications avant de recevoir le site final ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel"><p data-i18n="faq3A">Oui. Un lien de démonstration privé vous est envoyé avant la fin des 48–72h afin que vous puissiez tester sur téléphone et transmettre vos retours avant la version finale.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger">
+              <span data-i18n="faq4Q">Y a-t-il des frais mensuels d'hébergement ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel"><p data-i18n="faq4A">Non pour les sites vitrines et catalogues WhatsApp : je configure un hébergement statique gratuit et rapide. Si vous souhaitez un nom de domaine personnalisé (.tn ou .com), il est acheté directement à votre nom.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger">
+              <span data-i18n="faq5Q">Le site fonctionne-t-il bien en arabe (RTL) ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel"><p data-i18n="faq5A">Oui. La mise en page, l'alignement des textes, les menus et les tiroirs s'inversent proprement de droite à gauche en arabe, avec une typographie arabe lisible sur mobile.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-dark">
+      <div class="container inquiry-grid" data-reveal>
+        <div>
+          <span class="kicker" data-i18n="inqKicker">Démarrer une conversation</span>
+          <h2 class="serif" data-i18n-html="inqTitleHtml">Parlez-moi de <em>votre activité</em></h2>
+          <p class="lead" style="margin-top:18px" data-i18n="inqSub">Réponse directe sur WhatsApp pendant les horaires ouvrés (08:00–17:00, UTC+1).</p>
+
+          <div class="inquiry-meta">
+            <div class="inquiry-meta-row"><span data-i18n="inqM1L">WhatsApp</span><strong>+216 23 961 519</strong></div>
+            <div class="inquiry-meta-row"><span data-i18n="inqM2L">Paiement</span><strong data-i18n="inqM2V">D17 uniquement — 23 961 519</strong></div>
+            <div class="inquiry-meta-row"><span data-i18n="inqM3L">Villes desservies</span><strong data-i18n="inqM3V">Tunis · Sousse · Monastir · Sfax · Bizerte</strong></div>
+            <div class="inquiry-meta-row"><span data-i18n="inqM4L">Horaires</span><strong data-i18n="inqM4V">08:00 – 17:00 (Lun–Sam)</strong></div>
+          </div>
+        </div>
+
+        <form class="line-form" id="inquiryForm">
+          <label>
+            <span data-i18n="fName">Nom / Enseigne</span>
+            <input type="text" name="name" required placeholder="Ex. Cabinet Dr. Ben Ali" data-i18n-placeholder="fNamePh">
+          </label>
+          <label>
+            <span data-i18n="fType">Secteur</span>
+            <select name="type">
+              <option value="Clinic" data-i18n="optClinic">Clinique / Cabinet médical</option>
+              <option value="Shop" data-i18n="optShop">Boutique / Commerce</option>
+              <option value="Cafe" data-i18n="optCafe">Café / Restaurant</option>
+              <option value="Other" data-i18n="optOther">Autre activité</option>
+            </select>
+          </label>
+          <label>
+            <span data-i18n="fCity">Ville</span>
+            <input type="text" name="city" required placeholder="Tunis, Sousse, Monastir, Sfax, Bizerte…" data-i18n-placeholder="fCityPh">
+          </label>
+          <label>
+            <span data-i18n="fMsg">Notes ou lien Instagram (facultatif)</span>
+            <textarea name="notes" placeholder="Nombre de pages, langues souhaitées, délai…" data-i18n-placeholder="fMsgPh"></textarea>
+          </label>
+          <div>
+            <button type="submit" class="btn btn-wa" data-i18n="fSend">Envoyer sur WhatsApp</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand" style="margin-bottom:14px">
+            <span class="brand-mark"></span>
+            <span>ibrahim.dev</span>
+          </div>
+          <p class="lead" style="font-size:0.88rem;max-width:34ch" data-i18n="footDesc">Studio indépendant de création de sites web sobres et rapides pour cliniques, boutiques et cafés en Tunisie.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footCol1">Navigation</h4>
+          <ul>
+            <li><a href="#work" data-i18n="navWork">Projets</a></li>
+            <li><a href="#estimator" data-i18n="navEstimator">Estimateur</a></li>
+            <li><a href="#packages" data-i18n="navPackages">Formules</a></li>
+            <li><a href="#faq" data-i18n="navFaq">Questions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footCol2">Modèles</h4>
+          <ul>
+            <li><a href="demos/clinic/index.html">Clinique El Nour</a></li>
+            <li><a href="demos/shop/index.html">Maison Sol</a></li>
+            <li><a href="demos/cafe/index.html">Dar Café</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footCol3">Contact</h4>
+          <ul>
+            <li><a href="https://wa.me/21623961519" target="_blank" rel="noopener noreferrer">+216 23 961 519</a></li>
+            <li><a href="mailto:ibrahimbelakhoua7b3@gmail.com">ibrahimbelakhoua7b3@gmail.com</a></li>
+            <li>D17 : 23 961 519</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 ibrahim.dev</span>
+        <span data-i18n="footBottomR">Paiement D17 : 23 961 519 · FR / EN / AR</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Quick-View Modal -->
+  <div class="modal-backdrop" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="cmTitle">
+    <div class="modal-box">
+      <div class="modal-media"><img id="cmImg" src="" alt=""></div>
+      <div class="modal-body">
+        <button type="button" class="modal-close" id="cmClose" aria-label="Close">×</button>
+        <span class="mono-meta" id="cmMeta"></span>
+        <h3 class="serif" id="cmTitle" style="margin-top:8px"></h3>
+        <p class="lead" id="cmDesc" style="font-size:0.94rem;margin-top:12px"></p>
+        <ul class="modal-list" id="cmList"></ul>
+        <div class="btn-row">
+          <a id="cmLink" href="#" class="btn btn-primary btn-sm" data-i18n="openLive">Ouvrir le site</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

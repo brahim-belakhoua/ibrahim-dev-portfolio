@@ -1,0 +1,348 @@
+/* ==========================================================================
+   Dar Café — Responsive Editorial Motion Layer
+   Pure CSS + lightweight rAF JS (reduced-motion safe, RTL-aware)
+   ========================================================================== */
+
+/* Hero curtain & line-mask entrance */
+.cafe-hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.line-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+.line-mask > span {
+  display: inline-block;
+  transform: translateY(108%);
+  opacity: 0;
+  animation: cafeLineUp 0.9s var(--ease) forwards;
+}
+.line-mask.d2 > span { animation-delay: 0.14s; }
+
+.cafe-fade-in {
+  opacity: 0;
+  transform: translateY(16px);
+  animation: cafeFadeUp 0.8s var(--ease) forwards;
+}
+.cafe-fade-in.d1 { animation-delay: 0.08s; }
+.cafe-fade-in.d2 { animation-delay: 0.24s; }
+.cafe-fade-in.d3 { animation-delay: 0.36s; }
+.cafe-fade-in.d4 { animation-delay: 0.48s; }
+
+.cafe-curtain {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--surface-alt);
+  aspect-ratio: 4 / 3;
+  clip-path: inset(0 0 100% 0);
+  animation: cafeCurtain 1.05s var(--ease) 0.16s forwards;
+}
+.cafe-curtain img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.12);
+  animation: cafeZoomSettle 1.5s var(--ease) 0.16s forwards;
+  will-change: transform;
+}
+
+/* Subtle floating steam badge over corner of hero photo */
+.cafe-steam-badge {
+  position: absolute;
+  bottom: 16px;
+  inset-inline-start: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  background: rgba(252, 249, 243, 0.92);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--line);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  opacity: 0;
+  transform: translateY(10px);
+  animation: cafeFadeUp 0.75s var(--ease) 0.75s forwards;
+}
+.steam-svg {
+  width: 16px;
+  height: 18px;
+  overflow: visible;
+}
+.steam-svg path {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  opacity: 0.7;
+  animation: steamRise 2.8s ease-in-out infinite;
+}
+.steam-svg path:nth-child(2) { animation-delay: 0.65s; }
+.steam-svg path:nth-child(3) { animation-delay: 1.3s; }
+
+/* Subtle pulsing status indicator */
+.pulse-dot {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+.pulse-dot::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ok);
+  box-shadow: 0 0 0 0 rgba(38, 96, 65, 0.45);
+  animation: statusPulse 2.4s ease-out infinite;
+}
+.pulse-dot.closed::before {
+  background: var(--danger);
+  box-shadow: none;
+  animation: none;
+}
+
+/* Infinite Seamless Editorial Marquee */
+.cafe-marquee {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+  overflow: hidden;
+  padding: 15px 0;
+  direction: ltr;
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 44px;
+  animation: marqueeScroll 28s linear infinite;
+}
+.cafe-marquee:hover .marquee-track { animation-play-state: paused; }
+.marquee-group {
+  display: flex;
+  align-items: center;
+  gap: 44px;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+html[lang="ar"] .marquee-group {
+  font-family: var(--font-ar);
+  font-style: normal;
+  font-size: clamp(0.95rem, 1.6vw, 1.1rem);
+}
+.marquee-sep {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  background: var(--accent);
+  transform: rotate(45deg);
+  opacity: 0.5;
+}
+
+/* Animated sliding-indicator tabs */
+.cafe-tabs-wrap {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 40px;
+}
+.cafe-tab {
+  position: relative;
+  padding: 0 0 15px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--ink-subtle);
+  transition: color 0.2s ease;
+}
+.cafe-tab:hover { color: var(--ink); }
+.cafe-tab.active { color: var(--ink); }
+.tab-indicator {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  width: 0;
+  background: var(--accent);
+  transition: transform 0.36s var(--ease), width 0.36s var(--ease);
+  pointer-events: none;
+}
+
+/* Staggered animated menu cards */
+.cafe-menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 48px;
+}
+.cafe-menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 18px;
+  padding: 20px 14px;
+  margin-inline: -14px;
+  border-bottom: 1px solid var(--line);
+  opacity: 0;
+  transform: translateY(16px);
+  animation: cafeItemIn 0.52s var(--ease) forwards;
+  animation-delay: calc(var(--i, 0) * 65ms);
+  transition: background 0.22s ease, transform 0.22s var(--ease);
+}
+.cafe-menu-item:hover {
+  background: rgba(252, 249, 243, 0.72);
+  transform: translateX(4px);
+}
+html[dir="rtl"] .cafe-menu-item:hover { transform: translateX(-4px); }
+
+.cafe-menu-item h4 {
+  margin: 0 0 4px;
+  font-family: var(--font-serif);
+  font-size: 1.38rem;
+  font-weight: 500;
+  line-height: 1.15;
+}
+html[lang="ar"] .cafe-menu-item h4 {
+  font-family: var(--font-ar);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.cafe-menu-item p { margin: 0; font-size: 0.87rem; color: var(--ink-muted); }
+
+.menu-add {
+  position: relative;
+  overflow: hidden;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.12s ease;
+}
+.menu-add:active { transform: scale(0.94); }
+
+/* Button pulse when tray updates */
+.cart-trigger.bump {
+  animation: trayBump 0.4s var(--ease);
+}
+
+/* Micro toast notification */
+.cafe-toast {
+  position: fixed;
+  top: calc(var(--nav-h) + 14px);
+  inset-inline-end: 20px;
+  z-index: 90;
+  background: var(--dark-bg);
+  color: var(--dark-ink);
+  padding: 11px 18px;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+  border-inline-start: 2px solid #c89d72;
+  opacity: 0;
+  transform: translateY(-10px);
+  pointer-events: none;
+  transition: opacity 0.25s var(--ease), transform 0.25s var(--ease);
+}
+.cafe-toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Sticky mobile quick-order bar */
+.mobile-order-bar {
+  position: fixed;
+  inset-inline: 14px;
+  bottom: 14px;
+  z-index: 70;
+  display: none;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  background: var(--dark-bg);
+  color: var(--dark-ink);
+  box-shadow: 0 18px 36px -12px rgba(30, 23, 18, 0.45);
+  transform: translateY(130%);
+  transition: transform 0.35s var(--ease);
+}
+.mobile-order-bar.visible { transform: translateY(0); }
+.mobile-order-bar strong { font-size: 0.92rem; font-weight: 600; }
+.mobile-order-bar span { font-size: 0.78rem; color: var(--dark-muted); }
+
+/* Keyframes */
+@keyframes cafeLineUp {
+  to { transform: translateY(0); opacity: 1; }
+}
+@keyframes cafeFadeUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes cafeCurtain {
+  to { clip-path: inset(0 0 0 0); }
+}
+@keyframes cafeZoomSettle {
+  to { transform: scale(1); }
+}
+@keyframes steamRise {
+  0% { transform: translateY(4px); opacity: 0; }
+  40% { opacity: 0.85; }
+  100% { transform: translateY(-8px); opacity: 0; }
+}
+@keyframes statusPulse {
+  0% { box-shadow: 0 0 0 0 rgba(38, 96, 65, 0.45); }
+  70% { box-shadow: 0 0 0 8px rgba(38, 96, 65, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(38, 96, 65, 0); }
+}
+@keyframes marqueeScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes cafeItemIn {
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes trayBump {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .cafe-menu-grid { grid-template-columns: 1fr; gap: 6px; }
+  .cafe-menu-item { padding: 16px 8px; margin-inline: -8px; }
+  .cafe-menu-item:hover { transform: none; }
+  .mobile-order-bar { display: flex; }
+  .footer { padding-bottom: 92px; }
+}
+
+@media (max-width: 560px) {
+  .cafe-tabs-wrap { gap: 18px; }
+  .cafe-steam-badge { font-size: 0.66rem; padding: 7px 11px; }
+}
+
+/* Accessibility: respect reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .line-mask > span,
+  .cafe-fade-in,
+  .cafe-curtain,
+  .cafe-curtain img,
+  .cafe-steam-badge,
+  .cafe-menu-item {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+  .marquee-track,
+  .steam-svg path,
+  .pulse-dot::before {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,12 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Private outreach / leads (never commit)
+leads*.csv
+leads*.md
+outreach.md
+rules.md
+*.env

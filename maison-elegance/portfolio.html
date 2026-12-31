@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Maison Élégance · Tunis</title>
+  <meta name="description" content="Explore representative interior architecture, custom furniture, renovation, and executive office studies by Maison Élégance in Tunis.">
+  <meta property="og:title" content="Portfolio — Maison Élégance">
+  <meta property="og:image" content="assets/img/hero-salon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand-wordmark"><strong>Maison Élégance</strong><span>Tunis · Interiors</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="about.html" data-i18n="navAbout">About</a>
+        <a href="services.html" data-i18n="navServices">Services</a>
+        <a href="portfolio.html" class="active" data-i18n="navPortfolio">Portfolio</a>
+        <a href="contact.html" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="nav-right">
+        <div class="lang-toggle"><button type="button" data-lang="en" class="active">EN</button><button type="button" data-lang="fr">FR</button></div>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Open menu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-top">
+      <span class="brand-wordmark"><strong>Maison Élégance</strong><span>Tunis · Interiors</span></span>
+      <button type="button" class="mobile-menu-close" id="mobileClose" aria-label="Close menu">×</button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="index.html" data-i18n="navHome">Home</a>
+      <a href="about.html" data-i18n="navAbout">About</a>
+      <a href="services.html" data-i18n="navServices">Services</a>
+      <a href="portfolio.html" data-i18n="navPortfolio">Portfolio</a>
+      <a href="contact.html" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="mobile-menu-foot"><span data-i18n="footAddr">[Showroom Address, Tunis]</span><span data-i18n="footPhone">[+216 XX XXX XXX]</span></div>
+  </aside>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <span class="eyebrow" data-i18n="heroEye">Archive</span>
+          <h1 class="display" data-i18n-html="heroTitle">Selected <em>projects &amp; studies</em></h1>
+        </div>
+        <div>
+          <p class="lead" style="margin-bottom:12px" data-i18n="heroSub">Click any project to inspect scope, material palette, and architectural brief.</p>
+          <span class="placeholder-note" data-i18n="note">[Concept placeholder plates — replace with completed client photography]</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-tabs" id="pfFilters" role="tablist"></div>
+          <span class="placeholder-note" id="pfCount" style="border-bottom:0"></span>
+        </div>
+        <div class="portfolio-grid" id="pfGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col"><div class="brand-wordmark" style="margin-bottom:16px"><strong>Maison Élégance</strong><span>Tunis · Interiors</span></div><p class="lead" style="font-size:0.88rem;max-width:34ch" data-i18n="footTag"></p></div>
+        <div class="footer-col"><h4 data-i18n="footNav">Studio</h4><ul><li><a href="index.html" data-i18n="navHome">Home</a></li><li><a href="about.html" data-i18n="navAbout">About</a></li><li><a href="portfolio.html" data-i18n="navPortfolio">Portfolio</a></li><li><a href="contact.html" data-i18n="navContact">Contact</a></li></ul></div>
+        <div class="footer-col"><h4 data-i18n="footServ">Expertise</h4><ul><li><a href="services.html#architecture" data-i18n="fServ1">Interior Architecture</a></li><li><a href="services.html#living" data-i18n="fServ2">Living &amp; Bedroom Design</a></li><li><a href="services.html#furniture" data-i18n="fServ3">Custom-Made Furniture</a></li><li><a href="services.html#renovation" data-i18n="fServ4">Complete Renovation</a></li><li><a href="services.html#commercial" data-i18n="fServ5">Office &amp; Commercial</a></li></ul></div>
+        <div class="footer-col"><h4 data-i18n="footContact">Tunis Showroom</h4><ul><li data-i18n="footAddr">[Showroom Address, Tunis]</li><li data-i18n="footPhone">[+216 XX XXX XXX]</li><li data-i18n="footEmail">contact@maison-elegance.tn [to confirm]</li></ul></div>
+      </div>
+      <div class="footer-bottom"><span data-i18n="footRights">© 2026 Maison Élégance — Placeholder client build</span><span>EN / FR · Tunis</span></div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-overlay" id="pfModal" role="dialog" aria-modal="true" aria-labelledby="mdTitle">
+    <div class="modal-sheet">
+      <div class="modal-photo"><img id="mdImg" src="" alt=""></div>
+      <div class="modal-content">
+        <button type="button" class="modal-x" id="mdClose" aria-label="Close project detail">×</button>
+        <span class="eyebrow" id="mdCat"></span>
+        <h2 class="display" id="mdTitle" style="font-size:2.1rem;margin-bottom:14px"></h2>
+        <p class="lead" id="mdDesc" style="font-size:0.94rem"></p>
+        <ul class="modal-specs" id="mdSpecs"></ul>
+        <a href="contact.html" class="btn btn-dark" data-i18n="mdCta">Discuss a Similar Project</a>
+      </div>
+    </div>
+  </div>
+
+  <a href="contact.html" class="wa-concierge" id="waConcierge" aria-label="Contact via WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.5 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.4zM12 22c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 0 1 2 12C2 6.5 6.5 2 12 2c2.7 0 5.2 1 7.1 2.9A9.9 9.9 0 0 1 22 12c0 5.5-4.5 10-10 10zm5.5-7.4c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.1-.8 1-1 1.2-.4.2-.7.1a8.1 8.1 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.5-.5.3-.5v-.5c-.1-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/></svg>
+    <span data-i18n="waLabel">WhatsApp</span>
+  </a>
+
+  <script src="assets/js/app.js"></script>
+  <script>
+    const pfDict = {
+      en: {
+        heroEye: "Archive", heroTitle: "Selected <em>projects &amp; studies</em>",
+        heroSub: "Click any project to inspect scope, material palette, and architectural brief.",
+        note: "[Concept placeholder plates — replace with completed client photography]",
+        all: "All", res: "Residential", furn: "Furniture", reno: "Renovation", comm: "Commercial",
+        inspect: "Inspect Study", mdCta: "Discuss a Similar Project",
+        lblLoc: "Location", lblScope: "Scope", lblMat: "Materials", lblStat: "Status",
+        projectsWord: "studies"
+      },
+      fr: {
+        heroEye: "Archives", heroTitle: "Projets &amp; <em>études choisies</em>",
+        heroSub: "Cliquez sur un projet pour consulter le programme, les matières et la direction architecturale.",
+        note: "[Visuels conceptuels de présentation — à remplacer par les photos finales]",
+        all: "Tout", res: "Résidentiel", furn: "Mobilier", reno: "Rénovation", comm: "Commercial",
+        inspect: "Voir la fiche", mdCta: "Discuter d'un projet similaire",
+        lblLoc: "Lieu", lblScope: "Mission", lblMat: "Matières", lblStat: "Statut",
+        projectsWord: "études"
+      }
+    };
+
+    const projects = [
+      {
+        id: "salon", cat: "res", img: "assets/img/hero-salon.jpg",
+        en: { tag: "Residential · Living", title: "Villa Carthage Salon", loc: "Carthage [concept]", scope: "Interior architecture & furnishing", mat: "Limewash, travertine, walnut, brass", stat: "Concept study", desc: "A double-height reception room composed around a monolithic travertine hearth, low warm-beige bouclé seating, and soft linen window light." },
+        fr: { tag: "Résidentiel · Salon", title: "Salon Villa Carthage", loc: "Carthage [concept]", scope: "Architecture d'intérieur & mobilier", mat: "Chaux, travertin, noyer, laiton", stat: "Étude conceptuelle", desc: "Un salon double hauteur structuré autour d'une cheminée monolithique en travertin, d'assises en bouclé beige chaud et de voilages en lin." }
+      },
+      {
+        id: "renovation", cat: "reno", img: "assets/img/project-renovation.jpg",
+        en: { tag: "Complete Renovation", title: "Residence Les Berges", loc: "Les Berges du Lac [concept]", scope: "Turnkey spatial renovation", mat: "Ivory plaster, limestone, smoked oak", stat: "Concept study", desc: "Complete architectural restructuring replacing enclosed corridors with sculptural plaster archways and a calm floating timber stair." },
+        fr: { tag: "Rénovation complète", title: "Résidence Les Berges", loc: "Les Berges du Lac [concept]", scope: "Rénovation clé en main", mat: "Plâtre ivoire, pierre calcaire, chêne", stat: "Étude conceptuelle", desc: "Restructuration complète remplaçant les couloirs fermés par des arches sculpturales en plâtre et un escalier aérien en bois." }
+      },
+      {
+        id: "bedroom", cat: "res", img: "assets/img/project-bedroom.jpg",
+        en: { tag: "Residential · Suite", title: "Suite Marsa", loc: "La Marsa [concept]", scope: "Master bedroom & lighting", mat: "Oiled walnut, linen, antique brass", stat: "Concept study", desc: "An understated sleeping sanctuary pairing bespoke walnut joinery, travertine bedside plinths, and warm dimmable wall sconces." },
+        fr: { tag: "Résidentiel · Suite", title: "Suite Marsa", loc: "La Marsa [concept]", scope: "Suite parentale & éclairage", mat: "Noyer huilé, lin, laiton patiné", stat: "Étude conceptuelle", desc: "Un sanctuaire de repos associant ébénisterie en noyer, chevets en travertin et appliques murales en laiton brossé." }
+      },
+      {
+        id: "furniture", cat: "furn", img: "assets/img/project-furniture.jpg",
+        en: { tag: "Custom-Made Furniture", title: "Table Monograph Collection", loc: "Tunis Workshop [concept]", scope: "Bespoke dining table & chairs", mat: "Solid walnut, bouclé upholstery", stat: "Concept study", desc: "Made-to-measure sculptural dining table crafted in solid dark walnut alongside tailored warm-beige upholstered dining chairs." },
+        fr: { tag: "Mobilier sur mesure", title: "Collection Table Monographe", loc: "Atelier Tunis [concept]", scope: "Table et assises sur mesure", mat: "Noyer massif, tissu bouclé", stat: "Étude conceptuelle", desc: "Table sculptée sur mesure en noyer massif foncé accompagnée de chaises tapissées en bouclé beige chaud." }
+      },
+      {
+        id: "office", cat: "comm", img: "assets/img/project-office.jpg",
+        en: { tag: "Office & Commercial", title: "Executive Studio, Lac", loc: "Lac 2 [concept]", scope: "Commercial interior & millwork", mat: "Fluted walnut, travertine, taupe leather", stat: "Concept study", desc: "A quiet executive suite uniting fluted walnut cabinetry, full-height stone shelving, and restrained brass pendant lighting." },
+        fr: { tag: "Bureau & Commerce", title: "Cabinet Exécutif, Lac", loc: "Lac 2 [concept]", scope: "Aménagement tertiaire & menuiserie", mat: "Noyer cannelé, travertin, cuir taupe", stat: "Étude conceptuelle", desc: "Un bureau de direction alliant menuiserie cannelée en noyer, bibliothèques minérales et suspension fine en laiton." }
+      },
+      {
+        id: "materials", cat: "furn", img: "assets/img/studio-materials.jpg",
+        en: { tag: "Material Study", title: "Tunis Palette Archive", loc: "Maison Élégance Studio", scope: "Material sourcing & curation", mat: "Travertine, walnut, bouclé, brass", stat: "Studio archive", desc: "Our foundational material library guiding every residential and commercial commission toward tonal calm and long-term patina." },
+        fr: { tag: "Étude matières", title: "Archive Palette Tunis", loc: "Studio Maison Élégance", scope: "Sourcing et direction matières", mat: "Travertin, noyer, bouclé, laiton", stat: "Archive studio", desc: "Notre matériauthèque fondatrice guidant chaque projet vers une harmonie douce et des patines durables." }
+      }
+    ];
+
+    let lang = "en", filter = "all";
+
+    function renderFilters() {
+      const s = pfDict[lang];
+      const cats = [["all", s.all], ["res", s.res], ["furn", s.furn], ["reno", s.reno], ["comm", s.comm]];
+      document.getElementById("pfFilters").innerHTML = cats.map(([id, label]) =>
+        `<button type="button" class="filter-tab ${filter === id ? "active" : ""}" data-f="${id}">${label}</button>`
+      ).join("");
+      document.querySelectorAll("[data-f]").forEach((b) => b.addEventListener("click", () => {
+        filter = b.dataset.f;
+        renderFilters();
+        renderGrid();
+      }));
+    }
+
+    function openModal(id) {
+      const p = projects.find((x) => x.id === id);
+      if (!p) return;
+      const t = p[lang], s = pfDict[lang];
+      document.getElementById("mdImg").src = p.img;
+      document.getElementById("mdImg").alt = t.title;
+      document.getElementById("mdCat").textContent = t.tag;
+      document.getElementById("mdTitle").textContent = t.title;
+      document.getElementById("mdDesc").textContent = t.desc;
+      document.getElementById("mdSpecs").innerHTML = `
+        <li><span>${s.lblLoc}</span><strong>${t.loc}</strong></li>
+        <li><span>${s.lblScope}</span><strong>${t.scope}</strong></li>
+        <li><span>${s.lblMat}</span><strong>${t.mat}</strong></li>
+        <li><span>${s.lblStat}</span><strong>${t.stat}</strong></li>
+      `;
+      document.getElementById("pfModal").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function renderGrid() {
+      const s = pfDict[lang];
+      const list = filter === "all" ? projects : projects.filter((p) => p.cat === filter);
+      document.getElementById("pfCount").textContent = `${list.length} ${s.projectsWord}`;
+      document.getElementById("pfGrid").innerHTML = list.map((p) => `
+        <article class="pf-card" data-open="${p.id}">
+          <div class="frame"><img src="${p.img}" alt="${p[lang].title}" loading="lazy"></div>
+          <div class="project-meta-line"><span>${p[lang].tag}</span><span>${p[lang].stat}</span></div>
+          <h3 class="project-title">${p[lang].title}</h3>
+          <p class="project-desc">${p[lang].desc}</p>
+          <span class="editorial-link">${s.inspect}</span>
+        </article>
+      `).join("");
+      document.querySelectorAll("[data-open]").forEach((el) => el.addEventListener("click", () => openModal(el.dataset.open)));
+    }
+
+    document.getElementById("mdClose").addEventListener("click", () => { document.getElementById("pfModal").classList.remove("open"); document.body.style.overflow = ""; });
+    document.getElementById("pfModal").addEventListener("click", (e) => { if (e.target.id === "pfModal") { e.target.classList.remove("open"); document.body.style.overflow = ""; } });
+
+    MaisonElegance.init(pfDict, (l) => {
+      lang = l;
+      renderFilters();
+      renderGrid();
+    });
+  </script>
+</body>
+</html>

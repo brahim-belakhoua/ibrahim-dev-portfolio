@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dar Café — Café de spécialité &amp; viennoiserie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="cafe.css">
+</head>
+<body class="theme-cafe" data-page="cafe">
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <div class="demo-bar">
+    <div class="container">
+      <span data-i18n="banner">Démonstration Studio — ibrahim.dev</span>
+      <a href="../../index.html" data-i18n="back">Retour au portfolio</a>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand brand-display" data-i18n="brand">Dar Café</a>
+      <nav class="nav-links">
+        <a href="#menu" data-i18n="navMenu">La carte</a>
+        <a href="#hours" data-i18n="navHours">Horaires</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="fr" class="active">FR</button>
+          <button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="ar">AR</button>
+        </div>
+        <button type="button" class="cart-trigger" id="openTray">
+          <span data-i18n="trayLabel">Commande</span>
+          <span class="cart-count" id="trayCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-flagship cafe-hero">
+      <div class="container">
+        <div class="hero-top-meta cafe-fade-in d1">
+          <span class="pulse-dot" id="cafeStatus">Ouvert aujourd'hui · 07:30 – 22:00</span>
+          <span class="mono-meta" data-i18n="coords">Sousse · Tunis · 07:30 – 22:00</span>
+        </div>
+
+        <div class="hero-flagship-grid">
+          <div>
+            <span class="kicker cafe-fade-in d1" data-i18n="heroKicker">Torréfaction légère · Sousse &amp; Tunis</span>
+            <h1 class="serif hero-title">
+              <span class="line-mask"><span data-i18n="heroL1">Matins calmes,</span></span><br>
+              <span class="line-mask d2"><span data-i18n-html="heroL2"><em>espresso précis</em>.</span></span>
+            </h1>
+            <p class="lead cafe-fade-in d2" data-i18n="heroSub">Carte digitale pensée pour le QR code à table et la commande rapide à emporter sur WhatsApp.</p>
+            <div class="hero-cta-row cafe-fade-in d3">
+              <a href="#menu" class="btn btn-primary" data-i18n="heroBtn1">Découvrir la carte</a>
+              <a href="#hours" class="link-arrow" data-i18n="heroBtn2">Horaires &amp; adresse</a>
+            </div>
+          </div>
+
+          <div>
+            <div class="cafe-curtain" id="parallaxWrap">
+              <img id="parallaxImg" src="../../assets/img/cafe-hero.jpg" alt="Espresso et croissant frais chez Dar Café">
+              <div class="cafe-steam-badge" aria-hidden="true">
+                <svg class="steam-svg" viewBox="0 0 18 20">
+                  <path d="M4 18 C 2 13, 6 9, 4 3"/>
+                  <path d="M9 18 C 7 12, 11 8, 9 2"/>
+                  <path d="M14 18 C 12 13, 16 9, 14 4"/>
+                </svg>
+                <span data-i18n="steamTag">Fournée fraîche · 08:00</span>
+              </div>
+            </div>
+            <div class="photo-caption cafe-fade-in d4">
+              <span data-i18n="capL">Ouvert 7j/7 · 07:30 – 22:00</span>
+              <span data-i18n="capR">Sur place &amp; à emporter</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="cafe-marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span data-i18n="mq1">Torréfaction légère</span><span class="marquee-sep"></span>
+          <span data-i18n="mq2">Origine unique</span><span class="marquee-sep"></span>
+          <span data-i18n="mq3">Viennoiserie pur beurre</span><span class="marquee-sep"></span>
+          <span data-i18n="mq4">Sousse &amp; Tunis</span><span class="marquee-sep"></span>
+          <span data-i18n="mq5">Commande WhatsApp</span><span class="marquee-sep"></span>
+        </div>
+        <div class="marquee-group">
+          <span data-i18n="mq1">Torréfaction légère</span><span class="marquee-sep"></span>
+          <span data-i18n="mq2">Origine unique</span><span class="marquee-sep"></span>
+          <span data-i18n="mq3">Viennoiserie pur beurre</span><span class="marquee-sep"></span>
+          <span data-i18n="mq4">Sousse &amp; Tunis</span><span class="marquee-sep"></span>
+          <span data-i18n="mq5">Commande WhatsApp</span><span class="marquee-sep"></span>
+        </div>
+      </div>
+    </div>
+
+    <section id="menu" class="section section-alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="kicker" data-i18n="menuKicker">Menu</span>
+            <h2 class="serif" data-i18n-html="menuTitleHtml">Boissons &amp; <em>fournée du jour</em></h2>
+          </div>
+          <p data-i18n="menuSub">Touchez « Ajouter » pour préparer votre commande à emporter et l'envoyer directement sur WhatsApp.</p>
+        </div>
+
+        <div class="cafe-tabs-wrap" id="cafeTabs" role="tablist">
+          <span class="tab-indicator" id="tabIndicator" aria-hidden="true"></span>
+        </div>
+        <div class="cafe-menu-grid" id="cafeGrid"></div>
+      </div>
+    </section>
+
+    <section id="hours" class="section section-tight">
+      <div class="container split-2 top" data-reveal>
+        <div>
+          <span class="kicker" data-i18n="hrKicker">Nous trouver</span>
+          <h2 class="serif" style="margin-bottom:16px" data-i18n-html="hrTitleHtml">Passer prendre <em>un café</em></h2>
+          <p class="lead" data-i18n="hrSub">Rue du Port, Corniche — terrasse ombragée et Wi-Fi calme pour travailler.</p>
+        </div>
+        <ul class="hours-table">
+          <li><span data-i18n="d1">Lundi – Jeudi</span><strong>07:30 – 21:30</strong></li>
+          <li><span data-i18n="d2">Vendredi – Dimanche</span><strong>08:00 – 23:00</strong></li>
+          <li><span data-i18n="d3">Fournée du matin</span><strong>08:00 – 12:00</strong></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom" style="padding-top:0">
+      <span>© 2026 Dar Café (Modèle animé)</span>
+      <a href="../../index.html">Design : ibrahim.dev</a>
+    </div>
+  </footer>
+
+  <!-- Toast feedback -->
+  <div class="cafe-toast" id="cafeToast" role="status" aria-live="polite"></div>
+
+  <!-- Mobile sticky quick-order bar -->
+  <button type="button" class="mobile-order-bar" id="mobileOrderBar">
+    <div>
+      <strong id="mobBarTitle">0 articles</strong>
+      <span style="display:block" data-i18n="viewTray">Voir la commande</span>
+    </div>
+    <strong id="mobBarTotal">0 DT</strong>
+  </button>
+
+  <div class="drawer-backdrop" id="trayBackdrop"></div>
+  <aside class="drawer" id="trayDrawer" aria-label="Order tray">
+    <div class="drawer-head">
+      <strong data-i18n="trayTitle">Votre commande</strong>
+      <button type="button" id="closeTray" aria-label="Close">×</button>
+    </div>
+    <div class="drawer-body" id="trayItems"></div>
+    <div class="drawer-foot">
+      <div class="sum-total"><span data-i18n="totLabel">Total</span><span id="trayTotal">0 DT</span></div>
+      <button type="button" class="btn btn-wa btn-full" id="traySend" data-i18n="checkout">Envoyer sur WhatsApp</button>
+    </div>
+  </aside>
+
+  <script src="../../assets/js/main.js"></script>
+  <script>
+    const cafeI18n = {
+      fr: {
+        banner: "Démonstration Studio — ibrahim.dev", back: "Retour au portfolio", brand: "Dar Café",
+        navMenu: "La carte", navHours: "Horaires", trayLabel: "Commande", coords: "Sousse · Tunis · 07:30 – 22:00",
+        heroKicker: "Torréfaction légère · Sousse & Tunis",
+        heroL1: "Matins calmes,", heroL2: "<em>espresso précis</em>.",
+        heroSub: "Carte digitale pensée pour le QR code à table et la commande rapide à emporter sur WhatsApp.",
+        heroBtn1: "Découvrir la carte", heroBtn2: "Horaires & adresse",
+        steamTag: "Fournée fraîche · 08:00",
+        capL: "Ouvert 7j/7 · 07:30 – 22:00", capR: "Sur place & à emporter",
+        mq1: "Torréfaction légère", mq2: "Origine unique", mq3: "Viennoiserie pur beurre", mq4: "Sousse & Tunis", mq5: "Commande WhatsApp",
+        menuKicker: "Menu", menuTitleHtml: "Boissons &amp; <em>fournée du jour</em>",
+        menuSub: "Touchez « Ajouter » pour préparer votre commande à emporter et l'envoyer directement sur WhatsApp.",
+        hot: "Chaud", iced: "Glacé", bakery: "Viennoiserie", bowls: "Assiettes",
+        add: "Ajouter", added: "Ajouté à la commande", viewTray: "Voir la commande",
+        trayTitle: "Votre commande", totLabel: "Total", empty: "Aucun article sélectionné.", checkout: "Envoyer sur WhatsApp",
+        hrKicker: "Nous trouver", hrTitleHtml: "Passer prendre <em>un café</em>", hrSub: "Rue du Port, Corniche — terrasse ombragée et Wi-Fi calme pour travailler.",
+        d1: "Lundi – Jeudi", d2: "Vendredi – Dimanche", d3: "Fournée du matin",
+        openNow: "Ouvert maintenant", closedNow: "Fermé actuellement", itemsWord: "articles", itemWord: "article"
+      },
+      en: {
+        banner: "Studio Demo — ibrahim.dev", back: "Back to portfolio", brand: "Dar Café",
+        navMenu: "Menu", navHours: "Hours", trayLabel: "Order", coords: "Sousse · Tunis · 07:30 – 22:00",
+        heroKicker: "Light roast · Sousse & Tunis",
+        heroL1: "Quiet mornings,", heroL2: "<em>precise espresso</em>.",
+        heroSub: "Digital menu built for table QR codes and quick takeaway orders on WhatsApp.",
+        heroBtn1: "View menu", heroBtn2: "Hours & location",
+        steamTag: "Fresh bake · 08:00",
+        capL: "Open daily · 07:30 – 22:00", capR: "Dine-in & takeaway",
+        mq1: "Light roast", mq2: "Single origin", mq3: "Butter pastry", mq4: "Sousse & Tunis", mq5: "WhatsApp order",
+        menuKicker: "Menu", menuTitleHtml: "Drinks &amp; <em>morning bake</em>",
+        menuSub: "Tap Add to build a takeaway order and send it straight to WhatsApp.",
+        hot: "Espresso", iced: "Iced", bakery: "Bakery", bowls: "Plates",
+        add: "Add", added: "Added to order", viewTray: "View order",
+        trayTitle: "Your order", totLabel: "Total", empty: "No items selected yet.", checkout: "Send on WhatsApp",
+        hrKicker: "Visit us", hrTitleHtml: "Drop by for <em>a coffee</em>", hrSub: "Rue du Port, Corniche — shaded terrace and calm Wi-Fi for focused work.",
+        d1: "Monday – Thursday", d2: "Friday – Sunday", d3: "Morning bake",
+        openNow: "Open now", closedNow: "Currently closed", itemsWord: "items", itemWord: "item"
+      },
+      ar: {
+        banner: "نموذج استوديو — ibrahim.dev", back: "العودة إلى الأعمال", brand: "دار كافيه",
+        navMenu: "القائمة", navHours: "الأوقات", trayLabel: "الطلب", coords: "سوسة · تونس · 07:30 – 22:00",
+        heroKicker: "تحميص خفيف · سوسة وتونس",
+        heroL1: "صباحات هادئة،", heroL2: "<em>إسبريسو متقن</em>.",
+        heroSub: "قائمة رقمية مصممة لرمز QR على الطاولة والطلب السريع عبر واتساب.",
+        heroBtn1: "عرض القائمة", heroBtn2: "الأوقات والعنوان",
+        steamTag: "مخبوزات طازجة · 08:00",
+        capL: "مفتوح يومياً · 07:30 – 22:00", capR: "داخلي وسفري",
+        mq1: "تحميص خفيف", mq2: "مصدر واحد", mq3: "مخبوزات بالزبدة", mq4: "سوسة وتونس", mq5: "طلب عبر واتساب",
+        menuKicker: "القائمة", menuTitleHtml: "المشروبات <em>ومخبوزات اليوم</em>",
+        menuSub: "اضغط « إضافة » لتجهيز طلبك وإرساله مباشرة عبر واتساب.",
+        hot: "ساخن", iced: "بارد", bakery: "مخبوزات", bowls: "أطباق",
+        add: "إضافة", added: "أُضيف إلى الطلب", viewTray: "عرض الطلب",
+        trayTitle: "طلبك", totLabel: "الإجمالي", empty: "لم يتم اختيار أي صنف بعد.", checkout: "إرسال عبر واتساب",
+        hrKicker: "موقعنا", hrTitleHtml: "تفضل <em>لقهوة هادئة</em>", hrSub: "نهج الميناء، الكورنيش — شرفة مظللة وواي فاي هادئ للعمل.",
+        d1: "الإثنين – الخميس", d2: "الجمعة – الأحد", d3: "مخبوزات الصباح",
+        openNow: "مفتوح الآن", closedNow: "مغلق حالياً", itemsWord: "أصناف", itemWord: "صنف"
+      }
+    };
+
+    const items = [
+      { id: 1, cat: "hot", price: 5, name: { fr: "Espresso", en: "Espresso", ar: "إسبريسو" }, desc: { fr: "Origine unique Éthiopie, double extraction.", en: "Single-origin Ethiopia, double shot.", ar: "إثيوبيا، استخلاص مزدوج." } },
+      { id: 2, cat: "hot", price: 8, name: { fr: "Flat White", en: "Flat White", ar: "فلات وايت" }, desc: { fr: "Double espresso, micromousse veloutée.", en: "Double espresso with silky microfoam.", ar: "دبل إسبريسو مع حليب مخملي." } },
+      { id: 3, cat: "hot", price: 7, name: { fr: "Cortado", en: "Cortado", ar: "كورتادو" }, desc: { fr: "Équilibre franc entre ristretto et lait chaud.", en: "Equal parts ristretto and steamed milk.", ar: "توازن بين الريستريتو والحليب." } },
+      { id: 4, cat: "hot", price: 10, name: { fr: "V60 Filtre", en: "V60 Pour-Over", ar: "فلتر V60" }, desc: { fr: "Extraction lente, notes florales et agrumes.", en: "Slow brew with bright floral notes.", ar: "استخلاص بطيء بنكهات زهرية." } },
+      { id: 5, cat: "iced", price: 9, name: { fr: "Iced Latte Vanille", en: "Iced Vanilla Latte", ar: "آيس لاتيه فانيليا" }, desc: { fr: "Sirop maison, lait frais et glaçons clairs.", en: "House vanilla syrup, cold milk, clear ice.", ar: "فانيليا منزلية وحليب بارد." } },
+      { id: 6, cat: "iced", price: 11, name: { fr: "Matcha Glacé", en: "Iced Matcha", ar: "ماتشا مثلجة" }, desc: { fr: "Matcha cérémonial fouetté, lait au choix.", en: "Ceremonial matcha over cold milk.", ar: "ماتشا فاخرة مع حليب بارد." } },
+      { id: 7, cat: "iced", price: 8, name: { fr: "Cold Brew", en: "Cold Brew", ar: "كولد برو" }, desc: { fr: "Infusion à froid 16h, finition cacao douce.", en: "16-hour cold steep, smooth cocoa finish.", ar: "تنقيع بارد 16 ساعة." } },
+      { id: 8, cat: "bakery", price: 4, name: { fr: "Croissant au beurre", en: "Butter Croissant", ar: "كرواسون بالزبدة" }, desc: { fr: "Feuilletage pur beurre cuit chaque matin.", en: "Freshly laminated butter croissant.", ar: "مخبوز طازج كل صباح." } },
+      { id: 9, cat: "bakery", price: 7, name: { fr: "Roulé à la cannelle", en: "Cardamom Cinnamon Roll", ar: "رول القرفة" }, desc: { fr: "Brioche moelleuse, sucre brun et épices douces.", en: "Soft brioche swirl with warm spices.", ar: "بريوش طري بنكهة القرفة." } },
+      { id: 10, cat: "bowls", price: 14, name: { fr: "Granola & Yaourt Grec", en: "Greek Yogurt Granola", ar: "غرانولا وزبادي يوناني" }, desc: { fr: "Miel local, amandes grillées et fruits de saison.", en: "Local honey, toasted almonds, seasonal fruit.", ar: "عسل محلي ولوز محمص وفواكه." } },
+      { id: 11, cat: "bowls", price: 16, name: { fr: "Tartine Avocat & Œuf", en: "Avocado Toast", ar: "توست أفوكادو" }, desc: { fr: "Pain au levain toasté, citron confit et dukkah.", en: "Sourdough toast, preserved lemon, dukkah.", ar: "خبز خميرة طبيعية مع أفوكادو." } }
+    ];
+
+    let lang = "fr", cat = "hot", toastTimer = null;
+    const tray = {};
+
+    function updateStatus() {
+      const el = document.getElementById("cafeStatus");
+      if (!el) return;
+      const t = cafeI18n[lang];
+      const now = new Date();
+      const utc = now.getTime() + now.getTimezoneOffset() * 60000;
+      const tunis = new Date(utc + 3600000);
+      const day = tunis.getDay();
+      const mins = tunis.getHours() * 60 + tunis.getMinutes();
+      const closeMins = (day === 5 || day === 6 || day === 0) ? 1380 : 1290;
+      const openMins = (day === 5 || day === 6 || day === 0) ? 480 : 450;
+      const isOpen = mins >= openMins && mins < closeMins;
+      el.classList.toggle("closed", !isOpen);
+      const closeTxt = closeMins === 1380 ? "23:00" : "21:30";
+      el.textContent = isOpen ? `${t.openNow} · ${closeTxt}` : `${t.closedNow}`;
+    }
+
+    function moveTabIndicator() {
+      const active = document.querySelector(".cafe-tab.active");
+      const wrap = document.getElementById("cafeTabs");
+      const ind = document.getElementById("tabIndicator");
+      if (!active || !wrap || !ind) return;
+      const ar = active.getBoundingClientRect();
+      const wr = wrap.getBoundingClientRect();
+      ind.style.width = `${ar.width}px`;
+      ind.style.transform = `translateX(${ar.left - wr.left}px)`;
+    }
+
+    function renderTabs() {
+      const t = cafeI18n[lang];
+      const wrap = document.getElementById("cafeTabs");
+      const oldInd = document.getElementById("tabIndicator");
+      wrap.innerHTML = ["hot", "iced", "bakery", "bowls"].map((c) =>
+        `<button type="button" class="cafe-tab ${cat === c ? "active" : ""}" data-cat="${c}" role="tab" aria-selected="${cat === c}">${t[c]}</button>`
+      ).join("");
+      wrap.appendChild(oldInd);
+      wrap.querySelectorAll("[data-cat]").forEach((b) => b.addEventListener("click", () => {
+        if (cat === b.dataset.cat) return;
+        cat = b.dataset.cat;
+        wrap.querySelectorAll(".cafe-tab").forEach((x) => {
+          const isAct = x.dataset.cat === cat;
+          x.classList.toggle("active", isAct);
+          x.setAttribute("aria-selected", String(isAct));
+        });
+        moveTabIndicator();
+        renderMenu();
+      }));
+      requestAnimationFrame(moveTabIndicator);
+    }
+
+    function showToast(text) {
+      const el = document.getElementById("cafeToast");
+      el.textContent = text;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 1900);
+    }
+
+    function bumpTrigger() {
+      const btn = document.getElementById("openTray");
+      btn.classList.remove("bump");
+      void btn.offsetWidth;
+      btn.classList.add("bump");
+    }
+
+    function renderMenu() {
+      const t = cafeI18n[lang];
+      const list = items.filter((i) => i.cat === cat);
+      const grid = document.getElementById("cafeGrid");
+      grid.innerHTML = list.map((i, idx) => `
+        <div class="cafe-menu-item" style="--i:${idx}">
+          <div>
+            <h4>${i.name[lang]}</h4>
+            <p>${i.desc[lang]}</p>
+          </div>
+          <div class="menu-item-right">
+            <span class="menu-price">${i.price} DT</span>
+            <button type="button" class="menu-add" data-add="${i.id}">${t.add}</button>
+          </div>
+        </div>
+      `).join("");
+      grid.querySelectorAll("[data-add]").forEach((b) => b.addEventListener("click", () => {
+        const id = Number(b.dataset.add);
+        const item = items.find((x) => x.id === id);
+        tray[id] = (tray[id] || 0) + 1;
+        renderTray();
+        bumpTrigger();
+        showToast(`${item.name[lang]} — ${t.added}`);
+      }));
+    }
+
+    function renderTray() {
+      const t = cafeI18n[lang];
+      const entries = Object.entries(tray).filter(([, q]) => q > 0);
+      const count = entries.reduce((s, [, q]) => s + q, 0);
+      let total = 0;
+      document.getElementById("trayCount").textContent = String(count);
+
+      if (!entries.length) {
+        document.getElementById("trayItems").innerHTML = `<p style="color:var(--ink-subtle);margin:0;font-size:0.9rem">${t.empty}</p>`;
+      } else {
+        document.getElementById("trayItems").innerHTML = entries.map(([id, q]) => {
+          const item = items.find((x) => x.id === Number(id));
+          total += item.price * q;
+          return `
+            <div class="bag-item no-img">
+              <div>
+                <div class="bag-name">${item.name[lang]}</div>
+                <div class="bag-sub">${item.price} DT</div>
+              </div>
+              <div class="qty-box">
+                <button type="button" data-q="-1" data-id="${id}">−</button>
+                <span>${q}</span>
+                <button type="button" data-q="1" data-id="${id}">+</button>
+              </div>
+            </div>
+          `;
+        }).join("");
+        document.querySelectorAll("[data-q]").forEach((b) => b.addEventListener("click", () => {
+          const id = Number(b.dataset.id);
+          tray[id] = Math.max(0, (tray[id] || 0) + Number(b.dataset.q));
+          renderTray();
+        }));
+      }
+
+      document.getElementById("trayTotal").textContent = `${total} DT`;
+      const mob = document.getElementById("mobileOrderBar");
+      document.getElementById("mobBarTitle").textContent = `${count} ${count === 1 ? t.itemWord : t.itemsWord}`;
+      document.getElementById("mobBarTotal").textContent = `${total} DT`;
+      mob.classList.toggle("visible", count > 0);
+    }
+
+    function setTrayOpen(v) {
+      document.getElementById("trayDrawer").classList.toggle("open", v);
+      document.getElementById("trayBackdrop").classList.toggle("open", v);
+    }
+
+    document.getElementById("openTray").addEventListener("click", () => setTrayOpen(true));
+    document.getElementById("mobileOrderBar").addEventListener("click", () => setTrayOpen(true));
+    document.getElementById("closeTray").addEventListener("click", () => setTrayOpen(false));
+    document.getElementById("trayBackdrop").addEventListener("click", () => setTrayOpen(false));
+    document.getElementById("traySend").addEventListener("click", () => {
+      const entries = Object.entries(tray).filter(([, q]) => q > 0);
+      if (!entries.length) return;
+      let total = 0;
+      const lines = entries.map(([id, q]) => {
+        const i = items.find((x) => x.id === Number(id));
+        total += i.price * q;
+        return `- ${i.name[lang]} ×${q} (${i.price * q} DT)`;
+      });
+      openWA(`Bonjour Dar Café, commande à emporter :\n${lines.join("\n")}\nTotal : ${total} DT`);
+    });
+
+    // Lightweight scroll parallax on hero photo
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const pImg = document.getElementById("parallaxImg");
+    const pWrap = document.getElementById("parallaxWrap");
+    if (!reduceMotion && pImg && pWrap) {
+      let ticking = false;
+      const updateParallax = () => {
+        const rect = pWrap.getBoundingClientRect();
+        if (rect.bottom > 0 && rect.top < window.innerHeight) {
+          const shift = Math.max(-24, Math.min(24, (window.innerHeight / 2 - (rect.top + rect.height / 2)) * 0.08));
+          pImg.style.transform = `scale(1.06) translate3d(0, ${shift}px, 0)`;
+        }
+        ticking = false;
+      };
+      window.addEventListener("scroll", () => {
+        if (!ticking) { requestAnimationFrame(updateParallax); ticking = true; }
+      }, { passive: true });
+    }
+
+    window.addEventListener("resize", moveTabIndicator);
+
+    setupLang(cafeI18n, (l) => {
+      lang = l;
+      renderTabs();
+      renderMenu();
+      renderTray();
+      updateStatus();
+    });
+  </script>
+</body>
+</html>

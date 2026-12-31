@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinique El Nour — Cabinet médical & dentaire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body class="theme-clinic" data-page="clinic">
+  <div class="demo-bar">
+    <div class="container">
+      <span data-i18n="banner">Modèle de démonstration — ibrahim.dev</span>
+      <a href="../../index.html" data-i18n="back">Retour au portfolio</a>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand brand-serif" data-i18n="brand">Clinique El Nour</a>
+      <nav class="nav-links" aria-label="Clinic navigation">
+        <a href="#services" data-i18n="navServices">Soins</a>
+        <a href="#doctors" data-i18n="navDoctors">Médecins</a>
+        <a href="#hours" data-i18n="navHours">Horaires</a>
+        <a href="#booking" data-i18n="navBook">Rendez-vous</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="fr" class="active">FR</button>
+          <button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="ar">AR</button>
+        </div>
+        <a href="#booking" class="btn btn-primary btn-sm" data-i18n="ctaBook">Prendre RDV</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-split">
+      <div class="container hero-split-grid">
+        <div class="hero-split-text">
+          <span class="section-label" data-i18n="heroPill">Médecine générale · Dentaire · Pédiatrie — Tunis</span>
+          <h1 class="display" data-i18n="heroTitle">Un suivi médical attentif, dans un cadre apaisant.</h1>
+          <p class="lead" data-i18n="heroSub">Notre équipe vous reçoit sur rendez-vous du lundi au samedi. Réservez simplement votre créneau sur WhatsApp sans attente téléphonique.</p>
+          <div class="hero-split-actions">
+            <a href="#booking" class="btn btn-primary" data-i18n="heroBtn1">Demander un rendez-vous</a>
+            <a href="#services" class="text-link" data-i18n="heroBtn2">Consulter les soins</a>
+          </div>
+        </div>
+        <div>
+          <div class="hero-photo">
+            <img src="../../assets/img/clinic-hero.jpg" alt="Accueil lumineux de la Clinique El Nour">
+          </div>
+          <div class="hero-caption">
+            <span data-i18n="captionLoc">Av. Habib Bourguiba, Tunis</span>
+            <span data-i18n="captionTel">+216 71 000 000</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-label" data-i18n="servEye">Spécialités</span>
+            <h2 class="display" data-i18n="servTitle">Nos domaines de soins</h2>
+          </div>
+          <p data-i18n="servSub">Consultations sur rendez-vous, équipement stérilisé selon les normes actuelles et dossiers suivis avec rigueur.</p>
+        </div>
+
+        <div class="service-list">
+          <div class="service-row">
+            <span class="service-idx">01</span>
+            <strong class="service-title" data-i18n="s1Title">Médecine générale</strong>
+            <p class="service-desc" data-i18n="s1Desc">Bilans complets, suivi des pathologies chroniques, certificats médicaux et orientation vers des spécialistes.</p>
+          </div>
+          <div class="service-row">
+            <span class="service-idx">02</span>
+            <strong class="service-title" data-i18n="s2Title">Soins dentaires</strong>
+            <p class="service-desc" data-i18n="s2Desc">Détartrage, soins conservateurs, esthétique du sourire et bilan orthodontique pour adultes et enfants.</p>
+          </div>
+          <div class="service-row">
+            <span class="service-idx">03</span>
+            <strong class="service-title" data-i18n="s3Title">Pédiatrie</strong>
+            <p class="service-desc" data-i18n="s3Desc">Suivi de croissance, calendrier vaccinal et consultations de routine dans un environnement calme.</p>
+          </div>
+          <div class="service-row">
+            <span class="service-idx">04</span>
+            <strong class="service-title" data-i18n="s4Title">Urgences du jour</strong>
+            <p class="service-desc" data-i18n="s4Desc">Créneaux réservés chaque matin pour les douleurs aiguës et situations nécessitant un avis rapide.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="doctors" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-label" data-i18n="docEye">Équipe médicale</span>
+            <h2 class="display" data-i18n="docTitle">Praticiens du cabinet</h2>
+          </div>
+        </div>
+
+        <div class="doctors-grid">
+          <div class="doctor-item">
+            <h3>Dr. Sonia Ben Ali</h3>
+            <div class="doctor-role" data-i18n="d1Role">Médecine générale · 14 ans d'expérience</div>
+            <p data-i18n="d1Bio">Diplômée de la Faculté de Médecine de Tunis. Suivi familial et médecine préventive.</p>
+          </div>
+          <div class="doctor-item">
+            <h3>Dr. Karim Mansour</h3>
+            <div class="doctor-role" data-i18n="d2Role">Chirurgie dentaire · 10 ans d'expérience</div>
+            <p data-i18n="d2Bio">Spécialisé en soins conservateurs, prothèses esthétiques et prise en charge sans douleur.</p>
+          </div>
+          <div class="doctor-item">
+            <h3>Dr. Nadia Trabelsi</h3>
+            <div class="doctor-role" data-i18n="d3Role">Pédiatrie · 12 ans d'expérience</div>
+            <p data-i18n="d3Bio">Accompagnement du nourrisson à l'adolescent, prévention et conseils aux parents.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hours" class="section section-alt">
+      <div class="container split-2">
+        <div>
+          <span class="section-label" data-i18n="hrEye">Informations pratiques</span>
+          <h2 class="display" style="margin-bottom:24px" data-i18n="hrTitle">Horaires d'ouverture</h2>
+          <ul class="hours-list">
+            <li><span data-i18n="days1">Lundi – Vendredi</span><strong>08:30 – 19:00</strong></li>
+            <li><span data-i18n="days2">Samedi</span><strong>09:00 – 14:00</strong></li>
+            <li><span data-i18n="days3">Dimanche</span><strong data-i18n="closed">Fermé</strong></li>
+            <li><span data-i18n="langLabel">Langues parlées</span><strong>FR · EN · AR</strong></li>
+          </ul>
+        </div>
+        <div class="quote-block" style="margin-top:34px">
+          <p data-i18n="revText">« Un cabinet très calme, des explications claires et un créneau confirmé sur WhatsApp en quelques minutes. »</p>
+          <cite data-i18n="revAuthor">— Amira K., patiente depuis 2024</cite>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="section section-dark">
+      <div class="container contact-grid">
+        <div>
+          <span class="section-label" data-i18n="bkEye">Rendez-vous</span>
+          <h2 class="display" data-i18n="bkTitle">Demander un créneau</h2>
+          <p class="lead" style="margin-top:16px" data-i18n="bkSub">Remplissez ces trois informations pour ouvrir un message WhatsApp pré-rempli auprès du secrétariat.</p>
+          <div class="contact-meta">
+            <div><span data-i18n="locLabel">Adresse</span>: <strong data-i18n="captionLoc">Av. Habib Bourguiba, Tunis</strong></div>
+            <div><span data-i18n="telLabel">Téléphone</span>: <strong>+216 71 000 000</strong></div>
+          </div>
+        </div>
+        <form class="minimal-form" id="clinicForm">
+          <label>
+            <span data-i18n="fPatient">Nom complet</span>
+            <input type="text" name="name" required placeholder="Mohamed Ali">
+          </label>
+          <label>
+            <span data-i18n="fService">Spécialité</span>
+            <select name="service">
+              <option value="General" data-i18n="s1Title">Médecine générale</option>
+              <option value="Dental" data-i18n="s2Title">Soins dentaires</option>
+              <option value="Pediatrics" data-i18n="s3Title">Pédiatrie</option>
+              <option value="Urgent" data-i18n="s4Title">Urgences du jour</option>
+            </select>
+          </label>
+          <label>
+            <span data-i18n="fDate">Date souhaitée</span>
+            <input type="date" name="date" required>
+          </label>
+          <div style="margin-top:6px">
+            <button type="submit" class="btn btn-wa" data-i18n="fSubmit">Envoyer sur WhatsApp</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Clinique El Nour (Modèle de démonstration)</span>
+      <a href="../../index.html">Design: ibrahim.dev</a>
+    </div>
+  </footer>
+
+  <script src="../../assets/app.js"></script>
+  <script>
+    const clinicI18n = {
+      fr: {
+        banner: "Modèle de démonstration — ibrahim.dev",
+        back: "Retour au portfolio",
+        brand: "Clinique El Nour",
+        navServices: "Soins", navDoctors: "Médecins", navHours: "Horaires", navBook: "Rendez-vous",
+        ctaBook: "Prendre RDV",
+        heroPill: "Médecine générale · Dentaire · Pédiatrie — Tunis",
+        heroTitle: "Un suivi médical attentif, dans un cadre apaisant.",
+        heroSub: "Notre équipe vous reçoit sur rendez-vous du lundi au samedi. Réservez simplement votre créneau sur WhatsApp sans attente téléphonique.",
+        heroBtn1: "Demander un rendez-vous", heroBtn2: "Consulter les soins",
+        captionLoc: "Av. Habib Bourguiba, Tunis", captionTel: "+216 71 000 000",
+        servEye: "Spécialités", servTitle: "Nos domaines de soins",
+        servSub: "Consultations sur rendez-vous, équipement stérilisé selon les normes actuelles et dossiers suivis avec rigueur.",
+        s1Title: "Médecine générale", s1Desc: "Bilans complets, suivi des pathologies chroniques, certificats médicaux et orientation vers des spécialistes.",
+        s2Title: "Soins dentaires", s2Desc: "Détartrage, soins conservateurs, esthétique du sourire et bilan orthodontique pour adultes et enfants.",
+        s3Title: "Pédiatrie", s3Desc: "Suivi de croissance, calendrier vaccinal et consultations de routine dans un environnement calme.",
+        s4Title: "Urgences du jour", s4Desc: "Créneaux réservés chaque matin pour les douleurs aiguës et situations nécessitant un avis rapide.",
+        docEye: "Équipe médicale", docTitle: "Praticiens du cabinet",
+        d1Role: "Médecine générale · 14 ans d'expérience", d1Bio: "Diplômée de la Faculté de Médecine de Tunis. Suivi familial et médecine préventive.",
+        d2Role: "Chirurgie dentaire · 10 ans d'expérience", d2Bio: "Spécialisé en soins conservateurs, prothèses esthétiques et prise en charge sans douleur.",
+        d3Role: "Pédiatrie · 12 ans d'expérience", d3Bio: "Accompagnement du nourrisson à l'adolescent, prévention et conseils aux parents.",
+        hrEye: "Informations pratiques", hrTitle: "Horaires d'ouverture",
+        days1: "Lundi – Vendredi", days2: "Samedi", days3: "Dimanche", closed: "Fermé", langLabel: "Langues parlées",
+        revText: "« Un cabinet très calme, des explications claires et un créneau confirmé sur WhatsApp en quelques minutes. »",
+        revAuthor: "— Amira K., patiente depuis 2024",
+        bkEye: "Rendez-vous", bkTitle: "Demander un créneau",
+        bkSub: "Remplissez ces trois informations pour ouvrir un message WhatsApp pré-rempli auprès du secrétariat.",
+        locLabel: "Adresse", telLabel: "Téléphone",
+        fPatient: "Nom complet", fService: "Spécialité", fDate: "Date souhaitée", fSubmit: "Envoyer sur WhatsApp"
+      },
+      en: {
+        banner: "Demo Template — ibrahim.dev",
+        back: "Back to portfolio",
+        brand: "El Nour Clinic",
+        navServices: "Services", navDoctors: "Doctors", navHours: "Hours", navBook: "Booking",
+        ctaBook: "Book Visit",
+        heroPill: "General · Dental · Pediatrics — Tunis",
+        heroTitle: "Attentive medical care in a calm setting.",
+        heroSub: "Our team sees patients by appointment Monday through Saturday. Request your preferred time on WhatsApp without waiting on hold.",
+        heroBtn1: "Request an appointment", heroBtn2: "View services",
+        captionLoc: "Av. Habib Bourguiba, Tunis", captionTel: "+216 71 000 000",
+        servEye: "Specialties", servTitle: "Areas of care",
+        servSub: "Appointment-based consultations, modern sterilization standards, and thorough patient follow-up.",
+        s1Title: "General medicine", s1Desc: "Routine check-ups, chronic care follow-up, medical certificates, and specialist referrals.",
+        s2Title: "Dental care", s2Desc: "Scaling, restorative treatments, aesthetic care, and orthodontic assessments for adults and children.",
+        s3Title: "Pediatrics", s3Desc: "Growth tracking, vaccination schedules, and gentle routine care in a quiet environment.",
+        s4Title: "Same-day urgent care", s4Desc: "Reserved morning slots for acute pain or issues requiring prompt medical evaluation.",
+        docEye: "Medical team", docTitle: "Practitioners",
+        d1Role: "General Practice · 14 years experience", d1Bio: "Graduate of the Faculty of Medicine of Tunis. Family care and preventive medicine.",
+        d2Role: "Dental Surgery · 10 years experience", d2Bio: "Focused on restorative dentistry, natural prosthetics, and low-discomfort care.",
+        d3Role: "Pediatrics · 12 years experience", d3Bio: "Caring for infants through teenagers with clear guidance for parents.",
+        hrEye: "Practical info", hrTitle: "Opening hours",
+        days1: "Monday – Friday", days2: "Saturday", days3: "Sunday", closed: "Closed", langLabel: "Languages",
+        revText: "“A remarkably calm clinic, clear explanations, and an appointment confirmed on WhatsApp within minutes.”",
+        revAuthor: "— Amira K., patient since 2024",
+        bkEye: "Appointment", bkTitle: "Request a slot",
+        bkSub: "Fill in these three details to open a pre-filled WhatsApp message directly with our reception desk.",
+        locLabel: "Address", telLabel: "Phone",
+        fPatient: "Full name", fService: "Specialty", fDate: "Preferred date", fSubmit: "Send on WhatsApp"
+      },
+      ar: {
+        banner: "نموذج تجريبي — ibrahim.dev",
+        back: "العودة إلى الأعمال",
+        brand: "عيادة النور",
+        navServices: "الخدمات", navDoctors: "الأطباء", navHours: "الأوقات", navBook: "الحجز",
+        ctaBook: "احجز موعداً",
+        heroPill: "طب عام · أسنان · أطفال — تونس",
+        heroTitle: "رعاية طبية دقيقة في بيئة هادئة ومريحة.",
+        heroSub: "يستقبل فريقنا المرضى بمواعيد من الإثنين إلى السبت. اطلب موعدك مباشرة عبر واتساب دون انتظار على الهاتف.",
+        heroBtn1: "طلب موعد", heroBtn2: "استعراض الخدمات",
+        captionLoc: "شارع الحبيب بورقيبة، تونس", captionTel: "+216 71 000 000",
+        servEye: "الاختصاصات", servTitle: "مجالات الرعاية",
+        servSub: "استشارات بمواعيد منظمة، تجهيزات حديثة ومعقمة، ومتابعة دقيقة لملف كل مريض.",
+        s1Title: "الطب العام", s1Desc: "فحوصات شاملة، متابعة الأمراض المزمنة، الشهادات الطبية والتوجيه نحو المختصين.",
+        s2Title: "طب الأسنان", s2Desc: "تنظيف، علاجات تحفظية، تجميل الابتسامة وتقييم تقويم الأسنان للكبار والأطفال.",
+        s3Title: "طب الأطفال", s3Desc: "متابعة النمو، جدول التلاقيح واستشارات دورية في جو هادئ ومطمئن.",
+        s4Title: "الحالات المستعجلة", s4Desc: "مواعيد مخصصة صباح كل يوم للحالات العاجلة التي تتطلب استشارة سريعة.",
+        docEye: "الفريق الطبي", docTitle: "الأطباء",
+        d1Role: "طب عام · خبرة 14 سنة", d1Bio: "خريجة كلية الطب بتونس. متابعة عائلية وطب وقائي.",
+        d2Role: "جراحة الأسنان · خبرة 10 سنوات", d2Bio: "متخصص في العلاجات التحفظية، التركيبات التجميلية والعناية المريحة.",
+        d3Role: "طب الأطفال · خبرة 12 سنة", d3Bio: "رعاية الرضع والأطفال والمراهقين مع إرشادات واضحة للأهل.",
+        hrEye: "معلومات عملية", hrTitle: "أوقات العمل",
+        days1: "الإثنين – الجمعة", days2: "السبت", days3: "الأحد", closed: "مغلق", langLabel: "اللغات",
+        revText: "« عيادة هادئة جداً، شروحات واضحة، وتأكيد الموعد عبر واتساب في دقائق قليلة. »",
+        revAuthor: "— أميرة ك.، مراجعة منذ 2024",
+        bkEye: "حجز موعد", bkTitle: "اطلب موعداً",
+        bkSub: "أدخل هذه البيانات الثلاث لفتح رسالة واتساب جاهزة مباشرة مع مكتب الاستقبال.",
+        locLabel: "العنوان", telLabel: "الهاتف",
+        fPatient: "الاسم الكامل", fService: "الاختصاص", fDate: "التاريخ المناسب", fSubmit: "إرسال عبر واتساب"
+      }
+    };
+
+    setupLanguageSwitcher(clinicI18n);
+
+    document.getElementById("clinicForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const d = new FormData(e.target);
+      openWhatsApp(`Bonjour Clinique El Nour, je souhaite demander un rendez-vous.\nNom : ${d.get("name")}\nSpécialité : ${d.get("service")}\nDate : ${d.get("date")}`);
+    });
+  </script>
+</body>
+</html>
